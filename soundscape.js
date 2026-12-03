@@ -1,6 +1,6 @@
 /* ZENITH — original procedural soundscape. No external audio samples. */
 (()=>{"use strict";
-const key="zenithSound1";let pref={enabled:false,volume:.38,music:true};try{const v=JSON.parse(sessionStorage.getItem(key)||"null");if(v){pref.enabled=v.enabled===true;pref.music=v.music!==false;pref.volume=Number.isFinite(v.volume)?Math.max(0,Math.min(1,v.volume)):.38}}catch{}
+const key="zenithSound2";let pref={enabled:true,volume:.38,music:true};try{const v=JSON.parse(sessionStorage.getItem(key)||"null");if(v){pref.enabled=v.enabled===true;pref.music=v.music!==false;pref.volume=Number.isFinite(v.volume)?Math.max(0,Math.min(1,v.volume)):.38}}catch{}
 let ctx,master,ambience,musicGain,fx,noise,airPan,musicLoop,loading=false,lastVoice=0,lastHover=0,lastMove=0,lastClick=0,ducked=false;
 const media=new Set();
 const save=()=>{try{sessionStorage.setItem(key,JSON.stringify(pref))}catch{}};

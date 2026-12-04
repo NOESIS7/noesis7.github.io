@@ -55,6 +55,36 @@ window.ZenithV6Puzzles=[
         "type": "text",
         "title": "Fragmento de teste",
         "text": "VIDRO / TORRE / LUZ / PORTA / SOL. O recinto pede a palavra de chegada, não uma tradução literal da inscrição."
+      },
+      {
+        "type": "table",
+        "title": "Margem do copista — material comparativo",
+        "rows": [
+          [
+            "Material observado",
+            "Etiqueta"
+          ],
+          [
+            "palavras escritas",
+            "ETH"
+          ],
+          [
+            "fólios arquivados",
+            "ORA"
+          ],
+          [
+            "forma registrada num quadro",
+            "KAI"
+          ],
+          [
+            "voz ou sequência de som",
+            "SEL"
+          ],
+          [
+            "tempo ou duração",
+            "THEN"
+          ]
+        ]
       }
     ],
     "fragment": "Q7",
@@ -105,14 +135,19 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Ata de seleção",
-        "text": "Descarte cortes cujo raio não é inteiro. Ordene os demais do menor ao maior raio. Aplique a inscrição à lista de etiquetas; inscreva a etiqueta seguida do raio calculado (separados por espaço)."
+        "text": "Descarte cortes cujo raio não é inteiro. Ordene os demais do menor ao maior raio. Aplique a inscrição à lista de etiquetas; inscreva o sobrenome do autor da obra, a etiqueta seguida do raio calculado (separados por espaço)."
+      },
+      {
+        "type": "link",
+        "title": "Acervo textual de referência",
+        "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html"
       }
     ],
     "fragment": "M2",
     "requires": [
       "L1"
     ],
-    "check": "38101fe176a19311"
+    "check": "7af16c01bb033aeb"
   },
   {
     "id": "L3",
@@ -354,6 +389,11 @@ window.ZenithV6Puzzles=[
         "type": "text",
         "title": "Controle",
         "text": "Não utilize a data de reedições modernas."
+      },
+      {
+        "type": "link",
+        "title": "Acervo histórico de línguas",
+        "url": "https://en.wikisource.org/wiki/An_Essay_towards_a_Real_Character%2C_and_a_Philosophical_Language"
       }
     ],
     "fragment": "K5",
@@ -376,7 +416,12 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Inscrição",
-        "text": "Aplique MIR à sequência de vértices do caminho. Inscreva somente as letras, sem espaços. Guarde o selo restaurado."
+        "text": "Aplique MIR à sequência de vértices do caminho. Inscreva os sete fragmentos completos do dossiê (letra e número), na ordem resultante. Guarde o selo restaurado."
+      },
+      {
+        "type": "text",
+        "title": "Protocolo de autenticação do arquivo",
+        "text": "As letras identificam a posição de cada fragmento, mas não autenticam o registro. Consulte os sete fragmentos conquistados no dossiê e escreva cada identificador completo na ordem calculada."
       }
     ],
     "fragment": "L-AXIOMAS",
@@ -389,7 +434,7 @@ window.ZenithV6Puzzles=[
       "L6",
       "L7"
     ],
-    "check": "01337dedcb0e7bb1"
+    "check": "b81ce3f551fa0863"
   },
   {
     "id": "V1",
@@ -399,7 +444,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Nota de catálogo",
-        "text": "MCMLII. Três movimentos, sem sons intencionais do intérprete. #1133 segundos. Identifique a composição. THEN é duração; os três movimentos do nosso fac-símile têm durações próprias: 30, 143, 100 s."
+        "text": "MCMLII. Três movimentos, sem sons intencionais do intérprete. #1133 segundos. Identifique a composição e consulte as durações dos três movimentos da primeira versão registradas no catálogo de obras do compositor, não as durações de uma execução qualquer. THEN indica duração."
       },
       {
         "type": "audio",
@@ -409,10 +454,18 @@ window.ZenithV6Puzzles=[
         "events": [
           [
             30,
+            330
+          ],
+          [
+            33,
             440
           ],
           [
             173,
+            550
+          ],
+          [
+            193,
             660
           ],
           [
@@ -456,6 +509,11 @@ window.ZenithV6Puzzles=[
         "type": "text",
         "title": "Registro",
         "text": "Use apenas os dois limites internos da divisão em movimentos. Aplique VEK às duas etiquetas encontradas em ordem cronológica. Inscreva o título numérico da obra (minutos e segundos) seguido da etiqueta."
+      },
+      {
+        "type": "link",
+        "title": "Catálogo de referência — compositores",
+        "url": "https://data-johncage.org/pp/John-Cage-Work-Detail.cfm?work_ID=17"
       }
     ],
     "fragment": "H4",
@@ -505,14 +563,19 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Calibração",
-        "text": "Cada tom corresponde a um número MIDI. Compare A com B invertida; calcule B−A em cada posição, selecione a terceira diferença e indique também a soma das seis diferenças."
+        "text": "Cada tom corresponde a um número MIDI. Compare A com B invertida; calcule B−A em cada posição, selecione a terceira diferença e indique também a soma das seis diferenças. Antes dos dois números, inscreva o número BWV da obra pesquisada."
+      },
+      {
+        "type": "link",
+        "title": "Acervo de música — performance de referência",
+        "url": "https://www.bachvereniging.nl/en/bwv/bwv-1079-4"
       }
     ],
     "fragment": "N6",
     "requires": [
       "L1"
     ],
-    "check": "a32dbf3f7e1046e9"
+    "check": "738a8dfcf7a04036"
   },
   {
     "id": "V3",
@@ -551,14 +614,19 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Inscrição",
-        "text": "Selecione o terceiro par e inverta a razão. Registre os dois números inteiros, separados por dois-pontos."
+        "text": "Selecione o terceiro par e inverta a razão. Registre os dois números inteiros, separados por dois-pontos. Anteponha o sobrenome do autor da obra pesquisada."
+      },
+      {
+        "type": "link",
+        "title": "Catálogo histórico de música",
+        "url": "https://wellcomecollection.org/works/nu5fhxgj"
       }
     ],
     "fragment": "F2",
     "requires": [
       "L1"
     ],
-    "check": "87e146ec6551bed6"
+    "check": "30691594cddad3aa"
   },
   {
     "id": "V4",
@@ -797,7 +865,12 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Registro",
-        "text": "Determine a única ordem cronológica das sete letras e aplique MIR. Inscreva a sequência de letras."
+        "text": "Determine a única ordem cronológica das sete letras e aplique MIR. Inscreva os sete fragmentos completos do dossiê (letra e número), na ordem resultante."
+      },
+      {
+        "type": "text",
+        "title": "Protocolo de autenticação do arquivo",
+        "text": "As letras identificam a posição de cada fragmento, mas não autenticam o registro. Consulte os sete fragmentos conquistados no dossiê e escreva cada identificador completo na ordem calculada."
       }
     ],
     "fragment": "V-RESSOAR",
@@ -810,7 +883,7 @@ window.ZenithV6Puzzles=[
       "V6",
       "V7"
     ],
-    "check": "441a25beac97f7b6"
+    "check": "46e33b85fc9f1b21"
   },
   {
     "id": "M1",
@@ -1133,7 +1206,12 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Registro",
-        "text": "Reconstitua a sequência e aplique a inscrição. Inscreva as sete letras."
+        "text": "Reconstitua a sequência e aplique a inscrição. Inscreva os sete fragmentos completos do dossiê (letra e número), na ordem resultante."
+      },
+      {
+        "type": "text",
+        "title": "Protocolo de autenticação do arquivo",
+        "text": "As letras identificam a posição de cada fragmento, mas não autenticam o registro. Consulte os sete fragmentos conquistados no dossiê e escreva cada identificador completo na ordem calculada."
       }
     ],
     "fragment": "M-REFLEXO",
@@ -1146,7 +1224,7 @@ window.ZenithV6Puzzles=[
       "M6",
       "M7"
     ],
-    "check": "1a1350486cd72a60"
+    "check": "299573f29e152bec"
   },
   {
     "id": "C1",
@@ -1187,14 +1265,19 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Registro",
-        "text": "Use os instantes t=7n+5 para n=1,2,3. Colete o objeto de cada quadro, aplique a inscrição e escreva o objeto selecionado seguido do ano do filme."
+        "text": "Use os instantes t=7n+5 para n=1,2,3. Colete o objeto de cada quadro, aplique a inscrição e escreva o objeto selecionado seguido do ano do filme. Antes do objeto, inscreva o sobrenome do diretor da obra."
+      },
+      {
+        "type": "link",
+        "title": "Registro cinematográfico — acervo",
+        "url": "https://www.silentera.com/PSFL/data/V/VoyageATraversLImpossi1904.html"
       }
     ],
     "fragment": "Z4",
     "requires": [
       "L1"
     ],
-    "check": "0d4a2ce5f071df39"
+    "check": "1a7ba4e80e4bbc4e"
   },
   {
     "id": "C2",
@@ -1346,14 +1429,19 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Registro",
-        "text": "As unidades são km e km/h. Calcule os horários de chegada; ordene pelo tempo de chegada crescente. Aplique a inscrição. Registre o segmento e o horário de chegada."
+        "text": "As unidades são km e km/h. Calcule os horários de chegada; ordene pelo tempo de chegada crescente. Aplique a inscrição. Registre o segmento e o horário de chegada. Anteponha o sobrenome do autor real da obra, não o nome do narrador."
+      },
+      {
+        "type": "link",
+        "title": "Ficha de biblioteca",
+        "url": "https://catalog.folger.edu/record/68197"
       }
     ],
     "fragment": "L7",
     "requires": [
       "L1"
     ],
-    "check": "a4771a4b74af125d"
+    "check": "adebf32f1e85a469"
   },
   {
     "id": "C5",
@@ -1546,7 +1634,12 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Registro",
-        "text": "Use somente os quadros em que os objetos diferem. Ordene pela duração. Leia os objetos da versão B, aplique a inscrição e registre o último objeto divergente acompanhado do ano da obra."
+        "text": "Use somente os quadros em que os objetos diferem. Ordene pela duração. Leia os objetos da versão B, aplique a inscrição e registre o último objeto divergente acompanhado do ano da obra. Anteponha o nome da produtora original do filme histórico."
+      },
+      {
+        "type": "link",
+        "title": "Catálogo de preservação cinematográfica",
+        "url": "https://www.filmpreservation.org/preserved-films/screening-room/t1-the-thieving-hand-1908"
       }
     ],
     "fragment": "F3",
@@ -1554,7 +1647,7 @@ window.ZenithV6Puzzles=[
       "L1",
       "C1"
     ],
-    "check": "4c955ca535d645b1"
+    "check": "11307c15ff51d0a3"
   },
   {
     "id": "C8",
@@ -1570,6 +1663,11 @@ window.ZenithV6Puzzles=[
         "type": "text",
         "title": "Inscrição",
         "text": "Organize a cronologia sem lacunas e aplique MIR. Registre a sequência de letras."
+      },
+      {
+        "type": "text",
+        "title": "Protocolo de autenticação do arquivo",
+        "text": "As letras identificam a posição de cada fragmento, mas não autenticam o registro. Consulte os sete fragmentos conquistados no dossiê e escreva cada identificador completo na ordem calculada."
       }
     ],
     "fragment": "C-ORBITAL",
@@ -1582,6 +1680,6 @@ window.ZenithV6Puzzles=[
       "C6",
       "C7"
     ],
-    "check": "77d23347f6913bbf"
+    "check": "c59f0313cc19c52d"
   }
 ];

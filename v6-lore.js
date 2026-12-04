@@ -1,4 +1,4 @@
-/* ZENITH V6 — roteiro canônico, interlúdios por registro. */
+/* ZENITH V6 — roteiro canônico. */
 window.ZenithV6Lore={
   "stages": {
     "L1": [
@@ -712,6 +712,90 @@ window.ZenithV6Lore={
         [
           "O nome Morvael tem relação com Elias?",
           "As referências antigas e as anotações externas agora podem ser comparadas. Ainda falta o depoimento preservado que permita atribuir essa relação com segurança."
+        ]
+      ]
+    ],
+    "Z02": [
+      "Elias conservou uma cópia independente. A coordenada recuperada pertence ao perfil ficcional deste arquivo.",
+      [
+        [
+          "Por que um perfil externo?",
+          "Para manter uma cópia que a revisão central não pudesse substituir."
+        ],
+        [
+          "Quem é KAI?",
+          "Um arquivista cuja identidade ainda não foi confirmada."
+        ],
+        [
+          "O que devo preservar?",
+          "A associação entre cada publicação e seu resultado, mesmo que a ordem da plataforma mude."
+        ],
+        [
+          "Por que os originais importam?",
+          "Uma prévia preserva a aparência, não necessariamente os dados. Salve os arquivos originais sem convertê-los."
+        ]
+      ]
+    ],
+    "Z04": [
+      "A revisão conservou a assinatura de Elias, mas substituiu sua conclusão. O testemunho recuperado permite comparar as duas versões.",
+      [
+        [
+          "O que Elias descobriu?",
+          "A assinatura não garante que o conteúdo permaneceu igual."
+        ],
+        [
+          "Quando ele trabalhou?",
+          "Elias investigava posteriormente os documentos históricos da Custódia."
+        ],
+        [
+          "O que é SERAPH?",
+          "O depoimento associa o termo ao mecanismo; ainda é preciso confrontar as demais evidências."
+        ],
+        [
+          "Por que quatro dossiês?",
+          "Cada conjunto fornece uma evidência independente da versão central."
+        ]
+      ]
+    ],
+    "Z05": [
+      "SERAPH não era o meu nome. Era o nome do mecanismo. MORVAEL... assim me chamavam antes do recinto. Minha natureza continua indeterminada.",
+      [
+        [
+          "Você é MORVAEL?",
+          "É a designação da voz nos documentos, não uma prova de todas as interpretações da Ordem."
+        ],
+        [
+          "Por que usou outro nome?",
+          "Permiti que a identificação do mecanismo fosse confundida com a minha."
+        ],
+        [
+          "Por que mudou o depoimento?",
+          "A revisão central reduzia divergências a uma leitura. Elias mostrou o custo disso."
+        ],
+        [
+          "O que a Custódia pretendia?",
+          "Em 1999 separou as funções para que uma revisão não eliminasse todas as demais versões."
+        ]
+      ]
+    ],
+    "Z06": [
+      "As quatro funções foram restituídas. A decisão pertence à história do arquivo: conservar versões independentes ou autorizar uma interpretação central.",
+      [
+        [
+          "O que é preservar?",
+          "Manter testemunhos distintos e a possibilidade de compará-los."
+        ],
+        [
+          "O que é convergir?",
+          "Registrar a interpretação central como a versão escolhida."
+        ],
+        [
+          "Existe uma escolha obrigatória?",
+          "Não. O mecanismo foi resolvido e ambas as decisões encerram a ficção."
+        ],
+        [
+          "Posso reler tudo?",
+          "O dossiê conserva as inscrições e as conversas já recuperadas."
         ]
       ]
     ]

@@ -1,4 +1,4 @@
-/* ZENITH V6 — materiais do protótipo. */
+/* ZENITH V6 — evidências e investigações. */
 window.ZenithV6Puzzles=[
   {
     "id": "L1",
@@ -147,7 +147,20 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "7af16c01bb033aeb"
+    "check": "7af16c01bb033aeb",
+    "research": {
+      "name": "Flatland — capítulo sobre a classificação social",
+      "url": "https://www.gutenberg.org/files/201/201-h/201-h.htm",
+      "q": "No trecho sobre as classes sociais, qual é a figura geométrica dos advogados, categoria à qual pertence o narrador? Escreva o nome da figura em português ou inglês.",
+      "method": "O narrador representa uma perspectiva interna ao plano. Compare-a com a seção de um objeto tridimensional; não confunda a figura vista com o objeto integral.",
+      "note": "A observação depende da dimensão do observador.",
+      "checks": [
+        "1d906dba8ee7ff9a",
+        "59efe8064b99f33a",
+        "735d05cbe8e490e5",
+        "e9aabdcf78225e05"
+      ]
+    }
   },
   {
     "id": "L3",
@@ -211,7 +224,19 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "ef42c6afe5848dab"
+    "check": "ef42c6afe5848dab",
+    "research": {
+      "name": "Autômatos elementares — catálogo matemático",
+      "url": "https://mathworld.wolfram.com/ElementaryCellularAutomaton.html",
+      "q": "Compare a tabela de calibração com as regras elementares de Wolfram. Identifique pelo número decimal a regra que usa XOR somente dos vizinhos externos.",
+      "method": "O identificador da regra permite reconhecer o operador que gera cada linha. Não trate a célula central como uma terceira parcela.",
+      "note": "Uma regra repetida produz padrões sem que isso prove uma intenção.",
+      "checks": [
+        "0bfe98cca036538e",
+        "3496afede3ecade1",
+        "4a72912af486d720"
+      ]
+    }
   },
   {
     "id": "L4",
@@ -285,7 +310,18 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "42c5ce4e5acb2e8a"
+    "check": "42c5ce4e5acb2e8a",
+    "research": {
+      "name": "Ars brevis — Ramon Llull",
+      "url": "https://quiesramonllull.narpan.net/en/ars-brevis",
+      "q": "No alfabeto da primeira figura da Ars brevis, qual letra corresponde à verdade (truth)?",
+      "method": "A letra é um rótulo, não uma prova. Assim como a figura combinatória distingue termos, a tabela do recinto distingue o valor de uma afirmação de seu autor.",
+      "note": "Uma proposição deve ser testada independentemente de quem a assina.",
+      "checks": [
+        "cc0c0364c7c154c6",
+        "df59e0168cd4e460"
+      ]
+    }
   },
   {
     "id": "L6",
@@ -343,7 +379,19 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "85f04e504ec2576e"
+    "check": "85f04e504ec2576e",
+    "research": {
+      "name": "Hypnerotomachia Poliphili — gravura de 1499",
+      "url": "https://echoesofegypt.peabody.yale.edu/hieroglyphs/hypnerotomachia-poliphili",
+      "q": "Examine a gravura do monumento na edição veneziana. Qual animal sustenta o obelisco com inscrições?",
+      "method": "A posição do objeto em relação ao suporte é a analogia do copista para a transformação: separe a forma original da posição em que sua cópia foi inscrita.",
+      "note": "Um mesmo objeto pode conservar a forma sob uma transformação de representação.",
+      "checks": [
+        "d93eb2174ba6478f",
+        "d5729104511fcf9c",
+        "41b2a10cba6ea76c"
+      ]
+    }
   },
   {
     "id": "L7",
@@ -401,7 +449,19 @@ window.ZenithV6Puzzles=[
       "L1",
       "L2"
     ],
-    "check": "59c259a67627702a"
+    "check": "59c259a67627702a",
+    "research": {
+      "name": "Wilkins — organização das categorias",
+      "url": "https://aidaneid.github.io/The-Universal-Language-of-John-Wilkins/index.html",
+      "q": "Na organização reconstruída das tabelas filosóficas de 1668, quantos gêneros principais (genera) estruturam a classificação?",
+      "method": "A classificação identifica a obra da ficha A. Ela organiza conceitos por categorias, em vez de reproduzir a ordem alfabética das palavras.",
+      "note": "Uma classificação não é a realidade que classifica.",
+      "checks": [
+        "89e388a991f2006b",
+        "75be2f18976d7ebe",
+        "2decd8efb773f901"
+      ]
+    }
   },
   {
     "id": "L8",
@@ -520,7 +580,17 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "66659e8e20914c12"
+    "check": "66659e8e20914c12",
+    "research": {
+      "name": "Catálogo de John Cage — primeira versão",
+      "url": "https://data-johncage.org/pp/John-Cage-Work-Detail.cfm?work_ID=17",
+      "q": "Calcule os dois instantes de transição internos a partir das durações dos movimentos da primeira versão. Escreva ambos em segundos, na ordem cronológica, separados por vírgula.",
+      "method": "Use esses dois instantes como janelas de escuta na fita original do projeto. Os demais eventos são interferências.",
+      "note": "O silêncio escrito não elimina os acontecimentos que ocorrem durante ele.",
+      "checks": [
+        "aa20e2ca53906a7c"
+      ]
+    }
   },
   {
     "id": "V2",
@@ -575,7 +645,20 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "738a8dfcf7a04036"
+    "check": "738a8dfcf7a04036",
+    "research": {
+      "name": "Canon a 2 cancrizans — performance All of Bach",
+      "url": "https://www.bachvereniging.nl/en/bwv/bwv-1079-4",
+      "q": "Assista ou consulte a descrição da execução. Quantas linhas melódicas podem ser executadas simultaneamente quando a única linha escrita é lida nos dois sentidos?",
+      "method": "A demonstração do cânone fundamenta a comparação de A e B após a inversão temporal. As duas linhas de laboratório não são trechos da obra de Bach.",
+      "note": "Duas leituras podem coexistir sem que uma anule a outra.",
+      "checks": [
+        "370cabd51aa41871",
+        "7f6c80ae1472407c",
+        "1216819ca766d8b6",
+        "405fa049461658d3"
+      ]
+    }
   },
   {
     "id": "V3",
@@ -626,7 +709,19 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "30691594cddad3aa"
+    "check": "30691594cddad3aa",
+    "research": {
+      "name": "Musurgia universalis — exemplar Wellcome",
+      "url": "https://wellcomecollection.org/works/nu5fhxgj",
+      "q": "Na folha de rosto, o tratado declara estar organizado em X libros. Converta o numeral romano em decimal e inscreva o número de livros (não de volumes físicos).",
+      "method": "A distinção entre livros e volumes serve de controle para não confundir a divisão lógica de um tratado com seu suporte. Aplique VEK ao par de sons, não às frequências isoladas.",
+      "note": "A estrutura de um registro é distinta da quantidade de objetos que o contêm.",
+      "checks": [
+        "1beb2a448e88b7a6",
+        "5e0f1f2859b13f00",
+        "3f3d0c74d99c8cf4"
+      ]
+    }
   },
   {
     "id": "V4",
@@ -677,7 +772,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Nota",
-        "text": "O sufixo muda a quantidade. A amostra é uma sequência de cinco palavras faladas. Inverta a sequência, selecione a terceira palavra e indique seu significado em português."
+        "text": "O sufixo muda a quantidade. A amostra é uma sequência de cinco palavras faladas. Inverta a sequência, selecione a segunda palavra e indique seu significado em português."
       }
     ],
     "fragment": "P7",
@@ -850,7 +945,21 @@ window.ZenithV6Puzzles=[
       "L1",
       "V3"
     ],
-    "check": "073a159050565e62"
+    "check": "073a159050565e62",
+    "research": {
+      "name": "Atalanta fugiens — edição digital Furnace and Fugue",
+      "url": "https://pfandfcit.services.brown.edu/essays/bilak/",
+      "extra": "https://pfandfcit.services.brown.edu/atalanta-fugiens/emblem03.html",
+      "q": "Compare a análise das fugas e a edição do emblema III. Qual objeto nomeia a voz que retarda a perseguição, Pomum morans? Responda em português, inglês ou latim.",
+      "method": "O emblema combina palavra, imagem e vozes independentes. Ouça as três linhas se a edição carregar; na fita de laboratório, classifique cada frequência por sua função antes de inverter a sequência.",
+      "note": "O sentido nasce da relação entre vozes, não do isolamento de uma delas.",
+      "checks": [
+        "7936056b79cda5e1",
+        "620de2dfae86a723",
+        "49637d91fb197b19",
+        "2b8d5fc3d555ff99"
+      ]
+    }
   },
   {
     "id": "V8",
@@ -963,7 +1072,22 @@ window.ZenithV6Puzzles=[
       "L1",
       "M1"
     ],
-    "check": "5bd5928719cfd977"
+    "check": "5bd5928719cfd977",
+    "research": {
+      "name": "Palimpsesto de Arquimedes — projeto de recuperação",
+      "url": "https://archimedespalimpsest.org/about/",
+      "q": "O que foi escrito na camada superior do manuscrito reaproveitado no século XIII? Identifique o gênero do livro, em português ou inglês.",
+      "method": "A nova escrita não destruiu todo o conteúdo anterior. Trate o arquivo de imagem como suporte de camadas; não se limite à superfície exibida.",
+      "note": "Uma revisão não elimina necessariamente o testemunho subjacente.",
+      "checks": [
+        "1297ea1e51965812",
+        "828ac6d12db245cd",
+        "bbd85c7f2f46faef",
+        "026caff903dbaadd",
+        "f52311354b9dda4f",
+        "dd3d7d0dac6fc0dd"
+      ]
+    }
   },
   {
     "id": "M3",
@@ -1191,7 +1315,19 @@ window.ZenithV6Puzzles=[
       "L1",
       "M3"
     ],
-    "check": "b6259e38f2978696"
+    "check": "b6259e38f2978696",
+    "research": {
+      "name": "Manuscrito Voynich — f70v2",
+      "url": "https://www.jasondavies.com/voynich/f70v2_f70v1/",
+      "extra": "https://www.voynich.nu/q10/",
+      "q": "Na parte f70v2, observe o centro do diagrama circular. Qual signo zodiacal é representado pelos dois animais aquáticos?",
+      "method": "O diagrama permite reconhecer uma seção por imagem sem supor que a escrita foi decifrada. No inventário do encadernador, reconstrua a posição das folhas por marcas de borda, não por uma tradução inventada.",
+      "note": "Identificar a posição de um documento não autoriza inventar seu conteúdo.",
+      "checks": [
+        "6faa043f02da756d",
+        "9cd003d4a9874d3c"
+      ]
+    }
   },
   {
     "id": "M8",
@@ -1277,7 +1413,23 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "1a7ba4e80e4bbc4e"
+    "check": "1a7ba4e80e4bbc4e",
+    "research": {
+      "name": "Le Voyage à travers l'impossible — filme de 1904",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Voyage_%C3%A0_travers_l%27impossible_%28Georges_M%C3%A9li%C3%A8s%2C_1904%29.webm",
+      "extra": "https://www.acmi.net.au/works/114006--voyage-a-travers-limpossible/",
+      "q": "No episódio da chegada ao Sol, que meio de transporte conduz a expedição? Observe o filme ou consulte o registro cinematográfico.",
+      "method": "Identifique a sequência de viagem antes de consultar os quadros de ensaio. Os tempos da tabela são marcas de uma reconstrução ficcional, não timestamps do filme real.",
+      "note": "Uma reconstrução precisa declarar de que fonte se separa.",
+      "checks": [
+        "77f2a5ad1db9df85",
+        "40d0361561779d01",
+        "2393a209a0bdd66f",
+        "7715bb84d0f3c9fc",
+        "7315b538c6291108",
+        "75f16ba35c700f95"
+      ]
+    }
   },
   {
     "id": "C2",
@@ -1336,7 +1488,19 @@ window.ZenithV6Puzzles=[
       "L1",
       "M1"
     ],
-    "check": "04cbe836b4c7c878"
+    "check": "04cbe836b4c7c878",
+    "research": {
+      "name": "Catálogo estelar de Ptolomeu — Universidade de Michigan",
+      "url": "https://www.early-astronomy-um.org/ancient_ptolemy.php",
+      "q": "Na descrição das colunas do catálogo de estrelas, qual número indica as estrelas menos brilhantes na escala de magnitude de Ptolomeu?",
+      "method": "Compare magnitude de brilho histórica com magnitude de deslocamento geométrico. São medidas distintas; use distância euclidiana na tabela sintética, não brilho.",
+      "note": "A unidade e o critério de uma medida precisam permanecer explícitos.",
+      "checks": [
+        "330ca5890fd95f7d",
+        "655529f526e1e74b",
+        "4d0a838b8618fb6d"
+      ]
+    }
   },
   {
     "id": "C3",
@@ -1441,7 +1605,19 @@ window.ZenithV6Puzzles=[
     "requires": [
       "L1"
     ],
-    "check": "adebf32f1e85a469"
+    "check": "adebf32f1e85a469",
+    "research": {
+      "name": "The Man in the Moone — edição de 1638",
+      "url": "https://catalog.folger.edu/record/68197",
+      "extra": "https://learninglink.oup.com/access/content/history-in-practice-western-civ/backman3e-student-resources-volume-1-chapter-14-section-1-history-through-literature-2",
+      "q": "Na ficha da edição original, o narrador Domingo Gonsales recebe um epíteto inglês depois do nome. Transcreva esse epíteto, sem o artigo inicial se preferir.",
+      "method": "O nome impresso do narrador não é a autoria real. Identifique o autor e calcule a chegada a partir da tabela do recinto.",
+      "note": "A identidade apresentada por uma voz não basta para identificar seu autor.",
+      "checks": [
+        "e10b9749a6cdf97b",
+        "8a4637a2ec6e9b76"
+      ]
+    }
   },
   {
     "id": "C5",
@@ -1575,7 +1751,18 @@ window.ZenithV6Puzzles=[
       "L1",
       "M1"
     ],
-    "check": "3b4b644651a758ec"
+    "check": "3b4b644651a758ec",
+    "research": {
+      "name": "Waldseemüller — mapas de 1507 e 1516",
+      "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/documenting-new-knowledge.html",
+      "extra": "https://www.loc.gov/exhibits/exploring-the-early-americas/interactives/waldseemuller-maps/worldmap1507/index.html",
+      "q": "Qual nome geográfico registrado no mapa de 1507 deixa de aparecer no mapa de 1516, segundo a comparação da Library of Congress?",
+      "method": "Uma alteração de legenda não prova alteração do território. Nos mapas sintéticos, reconstrua a coordenada pela escala dos marcos comuns, não pelos nomes.",
+      "note": "Uma versão revisada pode omitir um nome sem eliminar a realidade anterior.",
+      "checks": [
+        "23d262eba27d63eb"
+      ]
+    }
   },
   {
     "id": "C7",
@@ -1647,7 +1834,24 @@ window.ZenithV6Puzzles=[
       "L1",
       "C1"
     ],
-    "check": "11307c15ff51d0a3"
+    "check": "11307c15ff51d0a3",
+    "research": {
+      "name": "The Thieving Hand — cópia sobrevivente de 1908",
+      "url": "https://www.ww.filmpreservation.org/preserved-films/screening-room/t1-the-thieving-hand-1908",
+      "q": "Na última sequência preservada, em que lugar o braço artificial volta ao dono anterior? Veja a cópia ou leia a descrição de preservação.",
+      "method": "O filme separa o agente aparente do objeto que age. Compare as versões A e B do storyboard do recinto; não atribua a diferença ao personagem sem examinar os quadros.",
+      "note": "A presença de um instrumento numa cena não identifica quem o controla.",
+      "checks": [
+        "5feafa53a15661c1",
+        "693004aec02dc39c",
+        "e8d1a21786d1c3cf",
+        "da4c3ec493cb7ae8",
+        "7edc2096a4afa56a",
+        "55a0c4ce5ff02f90",
+        "f67ee571c3512bcd",
+        "5121db90802cd5e6"
+      ]
+    }
   },
   {
     "id": "C8",
@@ -1662,7 +1866,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Inscrição",
-        "text": "Organize a cronologia sem lacunas e aplique MIR. Registre a sequência de letras."
+        "text": "Organize a cronologia sem lacunas e aplique MIR. Registre os sete fragmentos completos, com letras e números, na sequência resultante."
       },
       {
         "type": "text",

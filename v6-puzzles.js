@@ -1,0 +1,1587 @@
+/* ZENITH V6 — materiais do protótipo. */
+window.ZenithV6Puzzles=[
+  {
+    "id": "L1",
+    "title": "Gramática sem dicionário",
+    "inscription": "ETH MIR; ETH 4 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Fólio 17 — pares de observação",
+        "rows": [
+          [
+            "Inscrição",
+            "Material",
+            "Resultado observado"
+          ],
+          [
+            "ETH 2 VEK",
+            "SOL / LUA / ESTRELA",
+            "LUA"
+          ],
+          [
+            "ETH MIR; ETH 1 VEK",
+            "RIO / PONTE / TORRE",
+            "TORRE"
+          ],
+          [
+            "ETH 1 VEK",
+            "PORTA / LUZ / VIDRO",
+            "PORTA"
+          ],
+          [
+            "ETH MIR; ETH 2 VEK",
+            "A / B / C / D",
+            "C"
+          ],
+          [
+            "ORA VAR",
+            "registro A",
+            "A preservado"
+          ],
+          [
+            "ORA NEM VAR",
+            "registro B",
+            "B não preservado"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Margem numérica",
+        "text": "O escriba usa # para indicar a base do recinto: #5 = cinco; #10 = seis; #11 = sete; #20 = doze. Sem #, numerais decimais."
+      },
+      {
+        "type": "text",
+        "title": "Fragmento de teste",
+        "text": "VIDRO / TORRE / LUZ / PORTA / SOL. O recinto pede a palavra de chegada, não uma tradução literal da inscrição."
+      }
+    ],
+    "fragment": "Q7",
+    "requires": [],
+    "check": "8ae1676fbd5b9d01"
+  },
+  {
+    "id": "L2",
+    "title": "O habitante da segunda dimensão",
+    "inscription": "ORA MIR; ETH #2 VEK",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Bibliografia mutilada",
+        "text": "1884. Um narrador quadrado vive em um mundo plano; um visitante esférico atravessa esse mundo. Identifique a obra e investigue a ideia de seção, não o volume."
+      },
+      {
+        "type": "table",
+        "title": "Instrumento de corte",
+        "rows": [
+          [
+            "Registro",
+            "distância do plano ao centro de uma esfera de raio 13",
+            "etiqueta"
+          ],
+          [
+            "A",
+            12,
+            "LIMIAR"
+          ],
+          [
+            "B",
+            5,
+            "VESTE"
+          ],
+          [
+            "C",
+            0,
+            "NÚCLEO"
+          ],
+          [
+            "D",
+            9,
+            "MARGEM"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Ata de seleção",
+        "text": "Descarte cortes cujo raio não é inteiro. Ordene os demais do menor ao maior raio. Aplique a inscrição à lista de etiquetas; inscreva a etiqueta seguida do raio calculado (separados por espaço)."
+      }
+    ],
+    "fragment": "M2",
+    "requires": [
+      "L1"
+    ],
+    "check": "38101fe176a19311"
+  },
+  {
+    "id": "L3",
+    "title": "A máquina de estados",
+    "inscription": "ORA #5 VEK; ETH MIR",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Folha de calibração",
+        "rows": [
+          [
+            "vizinhança (esquerda, centro, direita)",
+            "estado seguinte"
+          ],
+          [
+            "000",
+            "0"
+          ],
+          [
+            "001",
+            "1"
+          ],
+          [
+            "010",
+            "0"
+          ],
+          [
+            "011",
+            "1"
+          ],
+          [
+            "100",
+            "1"
+          ],
+          [
+            "101",
+            "0"
+          ],
+          [
+            "110",
+            "1"
+          ],
+          [
+            "111",
+            "0"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Estado 01",
+        "text": "000010000\nCada linha seguinte é calculada simultaneamente; as bordas externas são zero. Considere a linha inicial como registro 1."
+      },
+      {
+        "type": "text",
+        "title": "Protocolo",
+        "text": "A inscrição seleciona uma geração e inverte os nove estados. Registre os nove bits, incluindo zeros à esquerda."
+      }
+    ],
+    "fragment": "R9",
+    "requires": [
+      "L1"
+    ],
+    "check": "ef42c6afe5848dab"
+  },
+  {
+    "id": "L4",
+    "title": "A partida sem jogador",
+    "inscription": "KAI MIR; KAI 2 VEK",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Registro de movimentos",
+        "text": "Somente um cavalo branco se move. Partida b1. Três saltos, sem capturas. Após o primeiro salto, a casa está na coluna c. Após o segundo, o cavalo está na quarta fileira. A última casa é f6."
+      },
+      {
+        "type": "text",
+        "title": "Nota do observador",
+        "text": "KAI: quadro ou estado registrado. Enumere as três casas de chegada (não inclua b1). Aplique a inscrição e escreva a casa selecionada."
+      },
+      {
+        "type": "image",
+        "title": "Tabuleiro",
+        "kind": "chess"
+      }
+    ],
+    "fragment": "A4",
+    "requires": [
+      "L1"
+    ],
+    "check": "06cbeb5c44f7dde6"
+  },
+  {
+    "id": "L5",
+    "title": "Os depoimentos contraditórios",
+    "inscription": "ORA NEM VAR; ETH MIR",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Declarações",
+        "rows": [
+          [
+            "Declarante",
+            "Afirmação"
+          ],
+          [
+            "A",
+            "B e C têm valores diferentes."
+          ],
+          [
+            "B",
+            "D é falso."
+          ],
+          [
+            "C",
+            "A e E são ambos verdadeiros."
+          ],
+          [
+            "D",
+            "B e C são falsos."
+          ],
+          [
+            "E",
+            "Exatamente dois entre A, B, C, D são verdadeiros."
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Condição",
+        "text": "Cada valor booleano deve coincidir com o valor da própria afirmação. A Custódia preserva todos os registros falsos; a inscrição ORA NEM VAR identifica os verdadeiros que não foram preservados. Escreva os valores A–E como 1 (verdadeiro) e 0 (falso), depois aplique ETH MIR à sequência."
+      }
+    ],
+    "fragment": "T3",
+    "requires": [
+      "L1"
+    ],
+    "check": "42c5ce4e5acb2e8a"
+  },
+  {
+    "id": "L6",
+    "title": "A gravura e o espelho",
+    "inscription": "KAI 2 VEK; ORA MIR",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Referência",
+        "text": "Um livro impresso em Veneza em 1499 apresenta a viagem onírica de Polifilo entre arquitetura e inscrições. A placa abaixo é uma recriação geométrica original, não a gravura histórica."
+      },
+      {
+        "type": "table",
+        "title": "Calibração das placas",
+        "rows": [
+          [
+            "Ponto",
+            "original (x,y)",
+            "cópia (u,v)"
+          ],
+          [
+            "O",
+            "0,0",
+            "2,1"
+          ],
+          [
+            "A",
+            "1,0",
+            "4,2"
+          ],
+          [
+            "B",
+            "0,1",
+            "1,3"
+          ],
+          [
+            "P",
+            "?",
+            "9,8"
+          ],
+          [
+            "Q",
+            "?",
+            "3,9"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Margem",
+        "text": "A mesma transformação afim atua em todos os pontos. KAI seleciona os pontos desconhecidos em ordem P,Q. Recupere o original do ponto selecionado. ORA MIR inverte a ordem do par. Inscreva y,x."
+      }
+    ],
+    "fragment": "B8",
+    "requires": [
+      "L1"
+    ],
+    "check": "85f04e504ec2576e"
+  },
+  {
+    "id": "L7",
+    "title": "A biblioteca sem índice",
+    "inscription": "ORA MIR; ETH #2 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Fichas de inventário",
+        "rows": [
+          [
+            "Ficha",
+            "data",
+            "descrição do exemplar",
+            "chave de margem"
+          ],
+          [
+            "B",
+            1884,
+            "Mundo plano narrado por um quadrado",
+            "97"
+          ],
+          [
+            "C",
+            1638,
+            "Viagem lunar de Domingo Gonsales",
+            "41"
+          ],
+          [
+            "A",
+            1668,
+            "Projeto de linguagem filosófica universal",
+            "73"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Índice da Custódia",
+        "text": "Identifique os três títulos em catálogos gratuitos. Ordene as fichas pelo ano de publicação, aplique MIR e selecione o segundo item. A inscrição deve conter o sobrenome do autor selecionado e a chave de margem."
+      },
+      {
+        "type": "text",
+        "title": "Controle",
+        "text": "Não utilize a data de reedições modernas."
+      }
+    ],
+    "fragment": "K5",
+    "requires": [
+      "L1",
+      "L2"
+    ],
+    "check": "59c259a67627702a"
+  },
+  {
+    "id": "L8",
+    "title": "A demonstração do recinto",
+    "inscription": "ORA MIR",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Rede de testemunhos",
+        "text": "Use os sete fragmentos obtidos neste canal. Identifique cada um pela letra inicial. O caminho dirigido tem as únicas ligações: Q→M, Q→T, M→R, M→B, R→A, T→B, A→T, B→K, K→M. Comece em Q, termine em K e visite cada vértice uma única vez."
+      },
+      {
+        "type": "text",
+        "title": "Inscrição",
+        "text": "Aplique MIR à sequência de vértices do caminho. Inscreva somente as letras, sem espaços. Guarde o selo restaurado."
+      }
+    ],
+    "fragment": "L-AXIOMAS",
+    "requires": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7"
+    ],
+    "check": "01337dedcb0e7bb1"
+  },
+  {
+    "id": "V1",
+    "title": "O compositor do silêncio",
+    "inscription": "THEN #1133; ORA 2 VEK",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Nota de catálogo",
+        "text": "MCMLII. Três movimentos, sem sons intencionais do intérprete. #1133 segundos. Identifique a composição. THEN é duração; os três movimentos do nosso fac-símile têm durações próprias: 30, 143, 100 s."
+      },
+      {
+        "type": "audio",
+        "title": "Fita de ambiente — versão instrumental de teste",
+        "mode": "events",
+        "duration": 273,
+        "events": [
+          [
+            30,
+            440
+          ],
+          [
+            173,
+            660
+          ],
+          [
+            270,
+            330
+          ],
+          [
+            272,
+            550
+          ]
+        ],
+        "sampleRate": 8000
+      },
+      {
+        "type": "table",
+        "title": "Inventário dos sons de referência",
+        "rows": [
+          [
+            "tom Hz",
+            "objeto"
+          ],
+          [
+            330,
+            "VIDRO"
+          ],
+          [
+            440,
+            "PAPEL"
+          ],
+          [
+            550,
+            "PORTA"
+          ],
+          [
+            660,
+            "RELÓGIO"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "Use apenas os dois limites internos da divisão em movimentos. Aplique VEK às duas etiquetas encontradas em ordem cronológica. Inscreva o título numérico da obra (minutos e segundos) seguido da etiqueta."
+      }
+    ],
+    "fragment": "H4",
+    "requires": [
+      "L1"
+    ],
+    "check": "66659e8e20914c12"
+  },
+  {
+    "id": "V2",
+    "title": "O cânone do caranguejo",
+    "inscription": "SEL MIR; ORA 3 VEK",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Referência indireta",
+        "text": "1747. Uma oferta musical. Duas vozes percorrem uma sequência em direções opostas. Identifique o cânone."
+      },
+      {
+        "type": "audio",
+        "title": "Voz A",
+        "mode": "notes",
+        "notes": [
+          60,
+          62,
+          65,
+          67,
+          71,
+          72
+        ],
+        "step": 0.7
+      },
+      {
+        "type": "audio",
+        "title": "Voz B",
+        "mode": "notes",
+        "notes": [
+          74,
+          72,
+          70,
+          69,
+          64,
+          61
+        ],
+        "step": 0.7
+      },
+      {
+        "type": "text",
+        "title": "Calibração",
+        "text": "Cada tom corresponde a um número MIDI. Compare A com B invertida; calcule B−A em cada posição, selecione a terceira diferença e indique também a soma das seis diferenças."
+      }
+    ],
+    "fragment": "N6",
+    "requires": [
+      "L1"
+    ],
+    "check": "a32dbf3f7e1046e9"
+  },
+  {
+    "id": "V3",
+    "title": "O instrumento de Kircher",
+    "inscription": "SEL #3 VEK; ORA MIR",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Fólio de harmonia",
+        "text": "1650. Um jesuíta publicou um tratado universal sobre música. A placa de laboratório compara razões de frequência. Os pares de sons devem ser expressos em razão irredutível (grave:agudo)."
+      },
+      {
+        "type": "audio",
+        "title": "Quatro pares",
+        "mode": "pairs",
+        "pairs": [
+          [
+            240,
+            360
+          ],
+          [
+            300,
+            400
+          ],
+          [
+            320,
+            400
+          ],
+          [
+            250,
+            500
+          ]
+        ],
+        "step": 1.3
+      },
+      {
+        "type": "text",
+        "title": "Inscrição",
+        "text": "Selecione o terceiro par e inverta a razão. Registre os dois números inteiros, separados por dois-pontos."
+      }
+    ],
+    "fragment": "F2",
+    "requires": [
+      "L1"
+    ],
+    "check": "87e146ec6551bed6"
+  },
+  {
+    "id": "V4",
+    "title": "A voz que nunca falou",
+    "inscription": "SEL MIR; SEL 2 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Cartões do fonetista",
+        "rows": [
+          [
+            "cartão",
+            "resultado da observação"
+          ],
+          [
+            "VEL",
+            "uma luz"
+          ],
+          [
+            "VELEN",
+            "várias luzes"
+          ],
+          [
+            "MOREN",
+            "várias sombras"
+          ],
+          [
+            "MOR",
+            "uma sombra"
+          ],
+          [
+            "NER",
+            "silêncio"
+          ]
+        ]
+      },
+      {
+        "type": "speech",
+        "title": "Amostra fonética",
+        "words": [
+          "mor",
+          "velen",
+          "ner",
+          "moren",
+          "vel"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Nota",
+        "text": "O sufixo muda a quantidade. A amostra é uma sequência de cinco palavras faladas. Inverta a sequência, selecione a terceira palavra e indique seu significado em português."
+      }
+    ],
+    "fragment": "P7",
+    "requires": [
+      "L1"
+    ],
+    "check": "7c76b97efa8ea3d4"
+  },
+  {
+    "id": "V5",
+    "title": "A terceira gravação",
+    "inscription": "SEL FAL; ORA 2 VEK",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Calibração",
+        "text": "FAL inverte a polaridade, não a ordem das amostras. A + FAL(A) produz zero. Dois registros têm a mesma base sonora, porém apenas um recebeu informação adicional."
+      },
+      {
+        "type": "audio",
+        "title": "Fita A / B",
+        "mode": "difference",
+        "secret": [
+          510,
+          680,
+          850,
+          1020
+        ],
+        "step": 0.8
+      },
+      {
+        "type": "table",
+        "title": "Tabela de conversão",
+        "rows": [
+          [
+            "Hz",
+            "código"
+          ],
+          [
+            510,
+            "17"
+          ],
+          [
+            680,
+            "29"
+          ],
+          [
+            850,
+            "43"
+          ],
+          [
+            1020,
+            "61"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Inscrição",
+        "text": "Cancele o som comum de A e B; numere as quatro janelas. Selecionar a segunda janela identifica um código. Registre o código e a frequência."
+      }
+    ],
+    "fragment": "D9",
+    "requires": [
+      "L1",
+      "V2"
+    ],
+    "check": "9fc7e14ea5def83e"
+  },
+  {
+    "id": "V6",
+    "title": "A fita fora de velocidade",
+    "inscription": "SEL #3 VEK; ORA MIR",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Calibração do recinto",
+        "text": "Cada janela contém um piloto que deveria ser 200 Hz e uma nota de informação. A velocidade altera as duas frequências pelo mesmo fator. Reconstrua os valores antes da alteração."
+      },
+      {
+        "type": "audio",
+        "title": "Fita variável",
+        "mode": "pairs",
+        "pairs": [
+          [
+            250,
+            625
+          ],
+          [
+            160,
+            480
+          ],
+          [
+            300,
+            1050
+          ],
+          [
+            220,
+            770
+          ]
+        ],
+        "step": 1.5
+      },
+      {
+        "type": "text",
+        "title": "Inscrição",
+        "text": "Selecione a terceira janela. Informe a frequência corrigida da nota de informação e a do piloto, nesta ordem invertida em relação ao par original."
+      }
+    ],
+    "fragment": "S1",
+    "requires": [
+      "L1",
+      "V3"
+    ],
+    "check": "f63b2e7c59d4abba"
+  },
+  {
+    "id": "V7",
+    "title": "A mensagem sem palavras",
+    "inscription": "SEL MIR; ETH #3 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Registro semântico",
+        "rows": [
+          [
+            "sinal (Hz)",
+            "categoria"
+          ],
+          [
+            300,
+            "objeto"
+          ],
+          [
+            450,
+            "ação"
+          ],
+          [
+            600,
+            "lugar"
+          ],
+          [
+            750,
+            "qualificador"
+          ]
+        ]
+      },
+      {
+        "type": "audio",
+        "title": "Registro ambiente de teste",
+        "mode": "notesHz",
+        "notes": [
+          300,
+          450,
+          600,
+          750,
+          450,
+          300
+        ],
+        "step": 0.6
+      },
+      {
+        "type": "text",
+        "title": "Nota de sintaxe",
+        "text": "Cada evento tem uma categoria; ORA (registro) guarda uma sequência. Aplique a inscrição. Responda com a categoria selecionada e quantas vezes ela aparece na gravação inteira."
+      }
+    ],
+    "fragment": "J8",
+    "requires": [
+      "L1",
+      "V3"
+    ],
+    "check": "073a159050565e62"
+  },
+  {
+    "id": "V8",
+    "title": "A composição restituída",
+    "inscription": "SEL MIR",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Partitura de montagem",
+        "text": "Sete fragmentos do dossiê têm letras identificadoras. A ordem de execução segue os intervalos: H precede N imediatamente; F precede P imediatamente; D precede S imediatamente; N precede F; P precede D; J encerra a execução."
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "Determine a única ordem cronológica das sete letras e aplique MIR. Inscreva a sequência de letras."
+      }
+    ],
+    "fragment": "V-RESSOAR",
+    "requires": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7"
+    ],
+    "check": "441a25beac97f7b6"
+  },
+  {
+    "id": "M1",
+    "title": "A imagem oblíqua",
+    "inscription": "KAI 2 VEK; ORA MIR",
+    "blocks": [
+      {
+        "type": "image",
+        "title": "Placa oblíqua",
+        "kind": "shear"
+      },
+      {
+        "type": "table",
+        "title": "Régua do impressor",
+        "rows": [
+          [
+            "ponto",
+            "original",
+            "impresso"
+          ],
+          [
+            "O",
+            "0,0",
+            "1,2"
+          ],
+          [
+            "A",
+            "1,0",
+            "3,2"
+          ],
+          [
+            "B",
+            "0,1",
+            "2,3"
+          ],
+          [
+            "P",
+            "?",
+            "10,5"
+          ],
+          [
+            "Q",
+            "?",
+            "12,7"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "A regra afim é fixa. KAI seleciona a segunda coordenada desconhecida. Recupere a coordenada original e inverta o par."
+      }
+    ],
+    "fragment": "C6",
+    "requires": [
+      "L1"
+    ],
+    "check": "86e1455997d457a5"
+  },
+  {
+    "id": "M2",
+    "title": "O arquivo dentro do arquivo",
+    "inscription": "ETH MIR; ETH #1 VEK",
+    "blocks": [
+      {
+        "type": "nested",
+        "title": "Impressão 02 — arquivo original"
+      },
+      {
+        "type": "text",
+        "title": "Nota do inventário",
+        "text": "Um suporte pode conservar mais do que a imagem exibida. O índice interno fornece uma nova instrução, além de três palavras de controle. Inscreva a palavra resultante e o número de arquivos do índice interno."
+      }
+    ],
+    "fragment": "E1",
+    "requires": [
+      "L1",
+      "M1"
+    ],
+    "check": "5bd5928719cfd977"
+  },
+  {
+    "id": "M3",
+    "title": "A escala recursiva",
+    "inscription": "KAI MIR; KAI 2 VEK",
+    "blocks": [
+      {
+        "type": "image",
+        "title": "Placa de repetição",
+        "kind": "recursive"
+      },
+      {
+        "type": "text",
+        "title": "Margem",
+        "text": "Cada bloco 3×3 segue a mesma matriz, exceto três células de impressão. Compare cada bloco com o bloco superior esquerdo, que está correto. Registre as anomalias em ordem de leitura por bloco, com coordenadas globais (linha,coluna, começando em 1). Aplique a inscrição e informe a coordenada."
+      }
+    ],
+    "fragment": "U4",
+    "requires": [
+      "L1"
+    ],
+    "check": "8be14d3844f193fa"
+  },
+  {
+    "id": "M4",
+    "title": "O documento que não existe",
+    "inscription": "KAI 2 VEK; ORA MIR",
+    "blocks": [
+      {
+        "type": "file",
+        "title": "Impressão sem extensão",
+        "name": "forma.dat",
+        "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\"><rect width=\"300\" height=\"180\" fill=\"#111\"/><g fill=\"none\" stroke=\"white\" stroke-width=\"2\"><rect x=\"20\" y=\"20\" width=\"40\" height=\"30\"/><rect x=\"140\" y=\"70\" width=\"40\" height=\"30\"/><rect x=\"240\" y=\"130\" width=\"40\" height=\"30\"/></g></svg>"
+      },
+      {
+        "type": "text",
+        "title": "Placa de referência",
+        "text": "Há três retângulos na impressão. Ordene pelos valores crescentes de x da borda esquerda. Selecione o segundo, informe (altura,largura) e as coordenadas invertidas (y,x) do canto superior esquerdo."
+      },
+      {
+        "type": "text",
+        "title": "Nota",
+        "text": "Não execute o arquivo. Reconheça seu formato textual, abra-o como texto ou renomeie a cópia para .svg para visualizar."
+      }
+    ],
+    "fragment": "I7",
+    "requires": [
+      "L1"
+    ],
+    "check": "3ff6ce30824a9cd2"
+  },
+  {
+    "id": "M5",
+    "title": "As cores que se anulam",
+    "inscription": "ORA MIR; ETH 2 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Aferição RGB",
+        "rows": [
+          [
+            "amostra",
+            "entrada (R,G,B)",
+            "saída (X,Y,Z)"
+          ],
+          [
+            "A",
+            "1,0,0",
+            "1,1,0"
+          ],
+          [
+            "B",
+            "0,1,0",
+            "1,0,1"
+          ],
+          [
+            "C",
+            "0,0,1",
+            "0,1,1"
+          ],
+          [
+            "P",
+            "40,70,20",
+            "?"
+          ],
+          [
+            "Q",
+            "15,80,30",
+            "?"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "A transformação é linear, sem deslocamento. Calcule a saída de P e Q; inverta a ordem da lista de resultados; selecione a segunda tripla. Inscreva X,Y,Z."
+      }
+    ],
+    "fragment": "G3",
+    "requires": [
+      "L1",
+      "M1"
+    ],
+    "check": "b68a82825ec1cfe0"
+  },
+  {
+    "id": "M6",
+    "title": "A fotografia de Fourier",
+    "inscription": "KAI MIR; KAI 1 VEK",
+    "blocks": [
+      {
+        "type": "image",
+        "title": "Impressão periódica",
+        "kind": "fourier"
+      },
+      {
+        "type": "text",
+        "title": "Nota técnica",
+        "text": "A imagem de 240×240 possui exatamente dois padrões senoidais: um varia apenas na horizontal, outro apenas na vertical. Conte ciclos completos ao longo de cada eixo ou use a transformada de Fourier. A ordem original é (horizontal, vertical). Aplique a inscrição e escreva o número selecionado e o período espacial em pixels."
+      }
+    ],
+    "fragment": "O5",
+    "requires": [
+      "L1"
+    ],
+    "check": "cb97cdc4ed156a10"
+  },
+  {
+    "id": "M7",
+    "title": "O manuscrito em doze folhas",
+    "inscription": "ORA MIR; ETH #4 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Inventário de bordas",
+        "rows": [
+          [
+            "folha",
+            "marca de entrada",
+            "marca de saída",
+            "margem"
+          ],
+          [
+            "F18",
+            "H",
+            "I",
+            "SI"
+          ],
+          [
+            "F11",
+            "A",
+            "B",
+            "RA"
+          ],
+          [
+            "F21",
+            "K",
+            "L",
+            "TE"
+          ],
+          [
+            "F14",
+            "D",
+            "E",
+            "MI"
+          ],
+          [
+            "F12",
+            "B",
+            "C",
+            "DO"
+          ],
+          [
+            "F19",
+            "I",
+            "J",
+            "NO"
+          ],
+          [
+            "F16",
+            "F",
+            "G",
+            "SOL"
+          ],
+          [
+            "F22",
+            "L",
+            "M",
+            "LU"
+          ],
+          [
+            "F15",
+            "E",
+            "F",
+            "FA"
+          ],
+          [
+            "F20",
+            "J",
+            "K",
+            "VA"
+          ],
+          [
+            "F13",
+            "C",
+            "D",
+            "RE"
+          ],
+          [
+            "F17",
+            "G",
+            "H",
+            "LA"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Nota do encadernador",
+        "text": "Comece pela folha que não recebe nenhuma saída. As bordas iguais se unem. Reconstrua a ordem completa; inverta a lista de margens e selecione a quarta margem. Inscreva também o número identificador da folha."
+      }
+    ],
+    "fragment": "Y2",
+    "requires": [
+      "L1",
+      "M3"
+    ],
+    "check": "b6259e38f2978696"
+  },
+  {
+    "id": "M8",
+    "title": "A placa das ausências",
+    "inscription": "ORA MIR",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Matriz de proveniência",
+        "text": "Use as letras dos sete fragmentos do canal. A montagem obedece a uma ordem geométrica: C é o extremo esquerdo, Y o direito; E fica imediatamente à direita de C, U imediatamente à direita de E, I entre U e G (adjacente a ambos), O entre G e Y (adjacente a ambos)."
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "Reconstitua a sequência e aplique a inscrição. Inscreva as sete letras."
+      }
+    ],
+    "fragment": "M-REFLEXO",
+    "requires": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6",
+      "M7"
+    ],
+    "check": "1a1350486cd72a60"
+  },
+  {
+    "id": "C1",
+    "title": "A viagem impossível",
+    "inscription": "KAI MIR; ETH 2 VEK",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Cartão cinematográfico",
+        "text": "1904. Um cineasta francês filmou viajantes em um veículo que chega ao Sol. Identifique o título; a fita abaixo é uma reconstrução esquemática do projeto, não o filme de época."
+      },
+      {
+        "type": "frames",
+        "title": "Fita de ensaio — quadros identificáveis",
+        "frames": [
+          [
+            5,
+            "relógio"
+          ],
+          [
+            12,
+            "locomotiva"
+          ],
+          [
+            19,
+            "montanha"
+          ],
+          [
+            26,
+            "sol"
+          ],
+          [
+            33,
+            "submarino"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "Use os instantes t=7n+5 para n=1,2,3. Colete o objeto de cada quadro, aplique a inscrição e escreva o objeto selecionado seguido do ano do filme."
+      }
+    ],
+    "fragment": "Z4",
+    "requires": [
+      "L1"
+    ],
+    "check": "0d4a2ce5f071df39"
+  },
+  {
+    "id": "C2",
+    "title": "O astrônomo que nunca existiu",
+    "inscription": "KAI MIR; KAI 2 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Catálogo sintético de calibração",
+        "rows": [
+          [
+            "estrela",
+            "referência (x,y)",
+            "manuscrito (x,y)"
+          ],
+          [
+            "A",
+            "1,4",
+            "1,4"
+          ],
+          [
+            "B",
+            "3,8",
+            "4,8"
+          ],
+          [
+            "C",
+            "5,2",
+            "5,2"
+          ],
+          [
+            "D",
+            "7,6",
+            "7,9"
+          ],
+          [
+            "E",
+            "9,3",
+            "11,3"
+          ],
+          [
+            "F",
+            "11,5",
+            "11,5"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Nota do cartógrafo",
+        "text": "O catálogo é uma simulação geométrica, não uma carta celeste real. Identifique estrelas deslocadas e ordene pelo deslocamento euclidiano crescente. Aplique a inscrição e escreva a letra selecionada seguida da magnitude do deslocamento."
+      }
+    ],
+    "fragment": "W8",
+    "requires": [
+      "L1",
+      "M1"
+    ],
+    "check": "04cbe836b4c7c878"
+  },
+  {
+    "id": "C3",
+    "title": "Ordinary Recordings",
+    "inscription": "KAI MIR; ETH #3 VEK",
+    "blocks": [
+      {
+        "type": "frames",
+        "title": "Seis registros domésticos — storyboard",
+        "frames": [
+          [
+            4,
+            "01 / copo"
+          ],
+          [
+            9,
+            "02 / chave"
+          ],
+          [
+            14,
+            "03 / livro"
+          ],
+          [
+            19,
+            "04 / janela"
+          ],
+          [
+            24,
+            "05 / lâmpada"
+          ],
+          [
+            29,
+            "06 / caixa"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Índice",
+        "text": "Os tempos são #4, #13, #22, #31, #40, #45. Converta de base 6. A Custódia guarda apenas os eventos cujo número de episódio é primo. Aplique a inscrição à lista dos objetos restantes. Inscreva o objeto e o segundo em decimal."
+      }
+    ],
+    "fragment": "X1",
+    "requires": [
+      "L1",
+      "C1"
+    ],
+    "check": "3fee33df268d2d5b"
+  },
+  {
+    "id": "C4",
+    "title": "O viajante lunar",
+    "inscription": "ORA MIR; ETH 1 VEK",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Ficha bibliográfica",
+        "text": "1638. Um viajante chamado Domingo Gonsales sobe em direção à Lua com auxílio de aves. Identifique a obra; o diário a seguir é fictício."
+      },
+      {
+        "type": "table",
+        "title": "Diário de viagem",
+        "rows": [
+          [
+            "segmento",
+            "distância",
+            "velocidade",
+            "hora de partida"
+          ],
+          [
+            "A",
+            "90",
+            "30",
+            "06:00"
+          ],
+          [
+            "B",
+            "120",
+            "40",
+            "10:00"
+          ],
+          [
+            "C",
+            "144",
+            "36",
+            "14:00"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "As unidades são km e km/h. Calcule os horários de chegada; ordene pelo tempo de chegada crescente. Aplique a inscrição. Registre o segmento e o horário de chegada."
+      }
+    ],
+    "fragment": "L7",
+    "requires": [
+      "L1"
+    ],
+    "check": "a4771a4b74af125d"
+  },
+  {
+    "id": "C5",
+    "title": "O episódio inexistente",
+    "inscription": "ORA MIR; ETH 2 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Fichário de episódios",
+        "rows": [
+          [
+            "episódio",
+            "duração (segundos)",
+            "índice editorial"
+          ],
+          [
+            "1",
+            35,
+            11
+          ],
+          [
+            "2",
+            42,
+            17
+          ],
+          [
+            "3",
+            51,
+            25
+          ],
+          [
+            "5",
+            75,
+            47
+          ],
+          [
+            "6",
+            90,
+            61
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Controle",
+        "text": "Cada coluna numérica é um polinômio de grau dois no número do episódio. Calcule os dados ausentes do episódio 4, formando (duração, índice). Aplique a inscrição e informe o elemento selecionado e a soma dos dois valores."
+      }
+    ],
+    "fragment": "B6",
+    "requires": [
+      "L1",
+      "C3"
+    ],
+    "check": "dd8257ada337d661"
+  },
+  {
+    "id": "C6",
+    "title": "O mapa de duas épocas",
+    "inscription": "KAI MIR; KAI 1 VEK",
+    "blocks": [
+      {
+        "type": "table",
+        "title": "Mapa de referência A — fictício",
+        "rows": [
+          [
+            "marco",
+            "x",
+            "y"
+          ],
+          [
+            "torre",
+            0,
+            0
+          ],
+          [
+            "ponte",
+            4,
+            0
+          ],
+          [
+            "poço",
+            0,
+            3
+          ],
+          [
+            "arquivo",
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "title": "Mapa B — fictício",
+        "rows": [
+          [
+            "marco",
+            "u",
+            "v"
+          ],
+          [
+            "torre",
+            10,
+            20
+          ],
+          [
+            "ponte",
+            18,
+            20
+          ],
+          [
+            "poço",
+            10,
+            26
+          ],
+          [
+            "arquivo",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "Mapas usam a mesma orientação e uma escala uniforme. Calcule a posição do arquivo no mapa B; aplique MIR ao par (u,v) e selecione a primeira coordenada. Inscreva essa coordenada e o fator de escala."
+      }
+    ],
+    "fragment": "A9",
+    "requires": [
+      "L1",
+      "M1"
+    ],
+    "check": "3b4b644651a758ec"
+  },
+  {
+    "id": "C7",
+    "title": "O cinema esquecido",
+    "inscription": "KAI MIR; ETH 1 VEK",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Ficha de cinema",
+        "text": "1908. Filme mudo sobre uma mão artificial que age por conta própria. Identifique a obra. O material abaixo é um storyboard autoral de comparação, não os fotogramas históricos."
+      },
+      {
+        "type": "frames",
+        "title": "Versão A",
+        "frames": [
+          [
+            3,
+            "luva"
+          ],
+          [
+            8,
+            "anel"
+          ],
+          [
+            13,
+            "bengala"
+          ],
+          [
+            18,
+            "relógio"
+          ]
+        ]
+      },
+      {
+        "type": "frames",
+        "title": "Versão B",
+        "frames": [
+          [
+            3,
+            "luva"
+          ],
+          [
+            8,
+            "chave"
+          ],
+          [
+            13,
+            "bengala"
+          ],
+          [
+            18,
+            "caixa"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "title": "Registro",
+        "text": "Use somente os quadros em que os objetos diferem. Ordene pela duração. Leia os objetos da versão B, aplique a inscrição e registre o último objeto divergente acompanhado do ano da obra."
+      }
+    ],
+    "fragment": "F3",
+    "requires": [
+      "L1",
+      "C1"
+    ],
+    "check": "4c955ca535d645b1"
+  },
+  {
+    "id": "C8",
+    "title": "A cronologia adulterada",
+    "inscription": "ORA MIR",
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Ata de sete registros",
+        "text": "Use as letras dos fragmentos deste canal. Z antecede W; X vem imediatamente depois de W; L antecede B; A vem imediatamente depois de B; F encerra; X antecede L; Z abre."
+      },
+      {
+        "type": "text",
+        "title": "Inscrição",
+        "text": "Organize a cronologia sem lacunas e aplique MIR. Registre a sequência de letras."
+      }
+    ],
+    "fragment": "C-ORBITAL",
+    "requires": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "check": "77d23347f6913bbf"
+  }
+];

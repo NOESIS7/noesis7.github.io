@@ -140,7 +140,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "link",
         "title": "Acervo textual de referência",
-        "url": "https://www.gutenberg.org/cache/epub/201/pg201-images.html"
+        "url": "https://www.gutenberg.org/files/97/97-h/97-h.htm"
       }
     ],
     "fragment": "M2",
@@ -150,7 +150,7 @@ window.ZenithV6Puzzles=[
     "check": "7af16c01bb033aeb",
     "research": {
       "name": "Flatland — capítulo sobre a classificação social",
-      "url": "https://www.gutenberg.org/files/201/201-h/201-h.htm",
+      "url": "https://www.gutenberg.org/files/97/97-h/97-h.htm",
       "q": "Na introdução de Flatland, o narrador identifica sua própria figura geométrica. Qual é essa figura? Confirme no texto original, não apenas na classificação geral das profissões.",
       "method": "O narrador representa uma perspectiva interna ao plano. Compare-a com a seção de um objeto tridimensional; não confunda a figura vista com o objeto integral.",
       "note": "A observação depende da dimensão do observador.",
@@ -158,8 +158,12 @@ window.ZenithV6Puzzles=[
         "1d906dba8ee7ff9a",
         "59efe8064b99f33a",
         "735d05cbe8e490e5",
-        "e9aabdcf78225e05"
-      ]
+        "e9aabdcf78225e05",
+        "e09ba4fc5811657e",
+        "cac47e2b420d3e7b",
+        "0bb99f4e8f14d524"
+      ],
+      "extra": "https://www.gutenberg.org/ebooks/97"
     }
   },
   {
@@ -389,7 +393,9 @@ window.ZenithV6Puzzles=[
       "checks": [
         "d93eb2174ba6478f",
         "d5729104511fcf9c",
-        "41b2a10cba6ea76c"
+        "41b2a10cba6ea76c",
+        "6d8f19c9761c0e0b",
+        "176ec4df638b3e0b"
       ]
     }
   },
@@ -656,7 +662,12 @@ window.ZenithV6Puzzles=[
         "370cabd51aa41871",
         "7f6c80ae1472407c",
         "1216819ca766d8b6",
-        "405fa049461658d3"
+        "405fa049461658d3",
+        "5d4aeaf17ff9b255",
+        "d9cbddace91371a4",
+        "bf68a2ba3294360a",
+        "6b65253fe6344eed",
+        "6d03ef002693ecf8"
       ]
     }
   },
@@ -948,8 +959,8 @@ window.ZenithV6Puzzles=[
     "check": "073a159050565e62",
     "research": {
       "name": "Atalanta fugiens — edição digital Furnace and Fugue",
-      "url": "https://pfandfcit.services.brown.edu/atalanta-fugiens/emblem01.html",
-      "extra": "https://digital.sciencehistory.org/works/pc289j53n/viewer/8k71nj20c",
+      "url": "https://furnaceandfugue.org/atalanta-fugiens/emblem01.html",
+      "extra": "https://digital.sciencehistory.org/works/pc289j53n/viewer/br86b455n",
       "q": "Na edição musical, examine as três vozes da fuga I. A terceira voz tem o nome Pomum objectum na descrição do acervo histórico. Qual objeto do mito de Atalanta esse nome representa? Ouça a fuga e acompanhe as linhas na partitura, se disponível.",
       "method": "O emblema combina palavra, imagem e vozes independentes. Ouça as três linhas se a edição carregar; na fita de laboratório, classifique cada frequência por sua função antes de inverter a sequência.",
       "note": "O sentido nasce da relação entre vozes, não do isolamento de uma delas.",
@@ -957,7 +968,11 @@ window.ZenithV6Puzzles=[
         "7936056b79cda5e1",
         "620de2dfae86a723",
         "49637d91fb197b19",
-        "2b8d5fc3d555ff99"
+        "2b8d5fc3d555ff99",
+        "997bcbcc2ce232e4",
+        "f8411d670b7fa1c1",
+        "1e64faac0332cd98",
+        "a9cf8e84d168a424"
       ]
     }
   },
@@ -1325,7 +1340,9 @@ window.ZenithV6Puzzles=[
       "note": "Identificar a posição de um documento não autoriza inventar seu conteúdo.",
       "checks": [
         "6faa043f02da756d",
-        "9cd003d4a9874d3c"
+        "9cd003d4a9874d3c",
+        "299a05885f5f0c74",
+        "251752089d0e3152"
       ]
     }
   },
@@ -1427,7 +1444,10 @@ window.ZenithV6Puzzles=[
         "2393a209a0bdd66f",
         "7715bb84d0f3c9fc",
         "7315b538c6291108",
-        "75f16ba35c700f95"
+        "75f16ba35c700f95",
+        "11f3e83354adeb61",
+        "630ae326df8bb016",
+        "e7dbffd3cae84bf9"
       ]
     }
   },
@@ -1838,7 +1858,7 @@ window.ZenithV6Puzzles=[
     "research": {
       "name": "The Thieving Hand — cópia sobrevivente de 1908",
       "url": "https://www.filmpreservation.org/preserved-films/screening-room/t1-the-thieving-hand-1908",
-      "q": "Na última sequência preservada, em que lugar o braço artificial volta ao dono anterior? Veja a cópia ou leia a descrição de preservação.",
+      "q": "Na sequência final descrita pela fundação de preservação (a cópia sobrevivente perdeu os últimos fotogramas), em que lugar o braço artificial retorna ao dono anterior? Veja o filme e consulte a descrição de preservação.",
       "method": "O filme separa o agente aparente do objeto que age. Compare as versões A e B do storyboard do recinto; não atribua a diferença ao personagem sem examinar os quadros.",
       "note": "A presença de um instrumento numa cena não identifica quem o controla.",
       "checks": [
@@ -1849,7 +1869,12 @@ window.ZenithV6Puzzles=[
         "7edc2096a4afa56a",
         "55a0c4ce5ff02f90",
         "f67ee571c3512bcd",
-        "5121db90802cd5e6"
+        "5121db90802cd5e6",
+        "bbba4aca679b0822",
+        "1619582d9f2f2763",
+        "3b1d9a29e7cad545",
+        "b6fa41a9dbc29507",
+        "2f2278fbcb1d6c87"
       ]
     }
   },

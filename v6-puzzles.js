@@ -6,6 +6,11 @@ window.ZenithV6Puzzles=[
     "inscription": "ETH MIR; ETH 4 VEK",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Descubra, pelos exemplos, o que MIR e VEK fazem. Aplique a inscrição ao fragmento de teste; não use as listas de calibração como resposta.\nInscrição esperada: Uma palavra em português."
+      },
+      {
         "type": "table",
         "title": "Fólio 17 — pares de observação",
         "rows": [
@@ -98,6 +103,11 @@ window.ZenithV6Puzzles=[
     "blocks": [
       {
         "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique o autor da obra de 1884. Calcule os raios das seções da esfera e aplique a inscrição somente aos cortes de raio inteiro. Confirme também a observação literária no acervo.\nInscrição esperada: Sobrenome do autor + etiqueta selecionada + raio inteiro.\nConfirme também a observação no campo separado de proveniência."
+      },
+      {
+        "type": "text",
         "title": "Bibliografia mutilada",
         "text": "1884. Um narrador quadrado vive em um mundo plano; um visitante esférico atravessa esse mundo. Identifique a obra e investigue a ideia de seção, não o volume."
       },
@@ -172,6 +182,11 @@ window.ZenithV6Puzzles=[
     "inscription": "ORA #5 VEK; ETH MIR",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Reconstrua as cinco gerações a partir da tabela de vizinhanças. Identifique a regra matemática na fonte e leia a geração pedida na inscrição.\nInscrição esperada: Nove bits, na ordem resultante, com zeros à esquerda.\nConfirme também a observação no campo separado de proveniência."
+      },
+      {
         "type": "table",
         "title": "Folha de calibração",
         "rows": [
@@ -221,7 +236,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Protocolo",
-        "text": "A inscrição seleciona uma geração e inverte os nove estados. Registre os nove bits, incluindo zeros à esquerda."
+        "text": "A inscrição seleciona uma geração e inverte a ordem dos nove bits, sem trocar 0 por 1. Registre os nove bits, incluindo zeros à esquerda."
       }
     ],
     "fragment": "R9",
@@ -249,6 +264,11 @@ window.ZenithV6Puzzles=[
     "blocks": [
       {
         "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Determine o percurso do cavalo que satisfaz todas as condições. Leia as casas de chegada conforme a inscrição.\nInscrição esperada: Uma casa de xadrez: letra da coluna seguida do número da fileira."
+      },
+      {
+        "type": "text",
         "title": "Registro de movimentos",
         "text": "Somente um cavalo branco se move. Partida b1. Três saltos, sem capturas. Após o primeiro salto, a casa está na coluna c. Após o segundo, o cavalo está na quarta fileira. A última casa é f6."
       },
@@ -274,6 +294,11 @@ window.ZenithV6Puzzles=[
     "title": "Os depoimentos contraditórios",
     "inscription": "ORA NEM VAR; ETH MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Encontre uma atribuição de valores que torne cada declaração coerente com seu próprio valor lógico. Consulte o alfabeto filosófico no acervo.\nInscrição esperada: Cinco bits, na ordem resultante da inscrição.\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "table",
         "title": "Declarações",
@@ -307,7 +332,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Condição",
-        "text": "Cada valor booleano deve coincidir com o valor da própria afirmação. A Custódia preserva todos os registros falsos; a inscrição ORA NEM VAR identifica os verdadeiros que não foram preservados. Escreva os valores A–E como 1 (verdadeiro) e 0 (falso), depois aplique ETH MIR à sequência."
+        "text": "Cada valor booleano deve coincidir com o valor da própria afirmação. A Custódia preserva os registros falsos; ORA NEM VAR identifica a classe dos verdadeiros não preservados. Para autenticar o conjunto, escreva TODOS os valores A–E como 1 (verdadeiro) e 0 (falso), inclusive os falsos, e só então aplique ETH MIR à sequência."
       }
     ],
     "fragment": "T3",
@@ -324,7 +349,8 @@ window.ZenithV6Puzzles=[
       "checks": [
         "cc0c0364c7c154c6",
         "df59e0168cd4e460"
-      ]
+      ],
+      "extra": "https://www.quiesramonllull.narpan.net/pt-pt/ars-brevis"
     }
   },
   {
@@ -332,6 +358,11 @@ window.ZenithV6Puzzles=[
     "title": "A gravura e o espelho",
     "inscription": "KAI 2 VEK; ORA MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique o suporte do monumento histórico, determine qual ponto desconhecido corresponde a ele e recupere suas coordenadas originais.\nInscrição esperada: Duas coordenadas inteiras na ordem y,x.\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "text",
         "title": "Referência",
@@ -405,6 +436,11 @@ window.ZenithV6Puzzles=[
     "inscription": "ORA MIR; ETH #2 VEK",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique os exemplares e reconstrua a ordem das fichas. Confirme a classificação da obra selecionada na fonte de proveniência.\nInscrição esperada: Sobrenome do autor selecionado + número da margem.\nConfirme também a observação no campo separado de proveniência."
+      },
+      {
         "type": "table",
         "title": "Fichas de inventário",
         "rows": [
@@ -466,7 +502,8 @@ window.ZenithV6Puzzles=[
         "89e388a991f2006b",
         "75be2f18976d7ebe",
         "2decd8efb773f901"
-      ]
+      ],
+      "extra": "https://publish.iupress.indiana.edu/read/speech-writing-and-sign/section/a057838a-422c-45d2-b23f-ea1d19543405"
     }
   },
   {
@@ -474,6 +511,11 @@ window.ZenithV6Puzzles=[
     "title": "A demonstração do recinto",
     "inscription": "ORA MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Determine o único percurso dirigido que visita os sete registros. Reúna os identificadores já obtidos no dossiê.\nInscrição esperada: Sete fragmentos completos, cada um com letra e número, na ordem da inscrição."
+      },
       {
         "type": "text",
         "title": "Rede de testemunhos",
@@ -509,8 +551,13 @@ window.ZenithV6Puzzles=[
     "blocks": [
       {
         "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Localize os dois limites internos da composição histórica e examine a fita de ensaio nesses instantes. Compare as frequências com o inventário.\nInscrição esperada: Título numérico da obra (minutos e segundos, sem sinais) + etiqueta sonora.\nConfirme também a observação no campo separado de proveniência."
+      },
+      {
+        "type": "text",
         "title": "Nota de catálogo",
-        "text": "MCMLII. Três movimentos, sem sons intencionais do intérprete. #1133 segundos. Identifique a composição e consulte as durações dos três movimentos da primeira versão registradas no catálogo de obras do compositor, não as durações de uma execução qualquer. THEN indica duração."
+        "text": "MCMLII. Três movimentos, sem sons intencionais do intérprete. #1133 segundos. Identifique a composição e consulte as durações dos três movimentos da primeira versão registradas no catálogo de obras do compositor, não as durações de uma execução qualquer. THEN indica duração. O numeral #1133 fornece a duração total, não os instantes de transição. Os dois instantes são as somas acumuladas após o primeiro e o segundo movimentos."
       },
       {
         "type": "audio",
@@ -595,7 +642,8 @@ window.ZenithV6Puzzles=[
       "note": "O silêncio escrito não elimina os acontecimentos que ocorrem durante ele.",
       "checks": [
         "aa20e2ca53906a7c"
-      ]
+      ],
+      "extra": "https://www.wisemusicclassical.com/work/64859/433--John-Cage/"
     }
   },
   {
@@ -603,6 +651,11 @@ window.ZenithV6Puzzles=[
     "title": "O cânone do caranguejo",
     "inscription": "SEL MIR; ORA 3 VEK",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique o cânone histórico e compare as alturas das duas gravações depois de aplicar a inscrição a B. Use a numeração MIDI, não o valor em Hz.\nInscrição esperada: Número BWV, diferença selecionada, soma das seis diferenças.\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "text",
         "title": "Referência indireta",
@@ -639,7 +692,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Calibração",
-        "text": "Cada tom corresponde a um número MIDI. Compare A com B invertida; calcule B−A em cada posição, selecione a terceira diferença e indique também a soma das seis diferenças. Antes dos dois números, inscreva o número BWV da obra pesquisada."
+        "text": "Cada tom corresponde a um número MIDI. Compare A com B invertida; calcule B−A em cada posição, selecione a terceira diferença e indique também a soma das seis diferenças. Antes dos dois números, inscreva o número BWV da obra pesquisada. Para converter uma frequência em número MIDI, use n = 69 + 12 × log₂(f/440), arredondando ao inteiro mais próximo, ou um afinador que exiba a nota e a oitava (Dó central = MIDI 60)."
       },
       {
         "type": "link",
@@ -676,6 +729,11 @@ window.ZenithV6Puzzles=[
     "title": "O instrumento de Kircher",
     "inscription": "SEL #3 VEK; ORA MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique o tratado e seu autor. Meça o par solicitado na gravação, simplifique a razão e aplique a inscrição.\nInscrição esperada: Sobrenome do autor + razão inteira a:b.\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "text",
         "title": "Fólio de harmonia",
@@ -741,6 +799,11 @@ window.ZenithV6Puzzles=[
     "inscription": "SEL MIR; SEL 2 VEK",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Ouça a sequência de palavras (ou consulte a transcrição). Compare as formas com os cartões e aplique a inscrição à ordem original.\nInscrição esperada: Uma palavra em português, com o plural quando indicado."
+      },
+      {
         "type": "table",
         "title": "Cartões do fonetista",
         "rows": [
@@ -800,6 +863,11 @@ window.ZenithV6Puzzles=[
     "blocks": [
       {
         "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Recupere o sinal adicional cancelando a base comum das duas fitas. Identifique a frequência da janela solicitada e seu código no inventário.\nInscrição esperada: Código decimal + frequência em Hz, sem unidade."
+      },
+      {
+        "type": "text",
         "title": "Calibração",
         "text": "FAL inverte a polaridade, não a ordem das amostras. A + FAL(A) produz zero. Dois registros têm a mesma base sonora, porém apenas um recebeu informação adicional."
       },
@@ -844,7 +912,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Inscrição",
-        "text": "Cancele o som comum de A e B; numere as quatro janelas. Selecionar a segunda janela identifica um código. Registre o código e a frequência."
+        "text": "Cancele o som comum de A e B; numere as quatro janelas. Selecionar a segunda janela identifica um código. Registre o código e a frequência. Em um editor de áudio, importe A e B, alinhe o início das duas e inverta a polaridade de B antes de somar. Não inverta a ordem temporal. As quatro janelas têm a mesma duração."
       }
     ],
     "fragment": "D9",
@@ -861,8 +929,13 @@ window.ZenithV6Puzzles=[
     "blocks": [
       {
         "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Selecione a janela pedida. Identifique as frequências do piloto e da informação e desfaça a alteração de velocidade nas duas.\nInscrição esperada: Frequência corrigida da informação, frequência corrigida do piloto."
+      },
+      {
+        "type": "text",
         "title": "Calibração do recinto",
-        "text": "Cada janela contém um piloto que deveria ser 200 Hz e uma nota de informação. A velocidade altera as duas frequências pelo mesmo fator. Reconstrua os valores antes da alteração."
+        "text": "Cada janela contém um piloto que deveria ser 200 Hz e uma nota de informação. A velocidade altera as duas frequências pelo mesmo fator. Reconstrua os valores antes da alteração. Em cada par, o tom de menor frequência é o piloto; o maior é a informação."
       },
       {
         "type": "audio",
@@ -906,6 +979,11 @@ window.ZenithV6Puzzles=[
     "title": "A mensagem sem palavras",
     "inscription": "SEL MIR; ETH #3 VEK",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Investigue a função das vozes da obra histórica. Na fita do projeto, associe os seis sons às categorias e aplique a inscrição.\nInscrição esperada: Nome da categoria + total de ocorrências dessa categoria na fita original.\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "table",
         "title": "Registro semântico",
@@ -961,7 +1039,7 @@ window.ZenithV6Puzzles=[
     "research": {
       "name": "Atalanta fugiens — edição digital Furnace and Fugue",
       "url": "https://furnaceandfugue.org/atalanta-fugiens/emblem01.html",
-      "extra": "https://digital.sciencehistory.org/works/pc289j53n/viewer/br86b455n",
+      "extra": "https://atalantachf.omeka.net/exhibits/show/about/sectiontwo/secondpage",
       "q": "Na edição musical, examine as três vozes da fuga I. A terceira voz tem o nome Pomum objectum na descrição do acervo histórico. Qual objeto do mito de Atalanta esse nome representa? Ouça a fuga e acompanhe as linhas na partitura, se disponível.",
       "method": "O emblema combina palavra, imagem e vozes independentes. Ouça as três linhas se a edição carregar; na fita de laboratório, classifique cada frequência por sua função antes de inverter a sequência.",
       "note": "O sentido nasce da relação entre vozes, não do isolamento de uma delas.",
@@ -982,6 +1060,11 @@ window.ZenithV6Puzzles=[
     "title": "A composição restituída",
     "inscription": "SEL MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Monte a ordem de execução dos sete fragmentos pelas relações de precedência. Aplique a inscrição e consulte o dossiê.\nInscrição esperada: Sete fragmentos completos com letra e número."
+      },
       {
         "type": "text",
         "title": "Partitura de montagem",
@@ -1015,6 +1098,11 @@ window.ZenithV6Puzzles=[
     "title": "A imagem oblíqua",
     "inscription": "KAI 2 VEK; ORA MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Deduza a transformação geométrica usando os três pontos conhecidos. Inverta a transformação do ponto selecionado.\nInscrição esperada: Duas coordenadas inteiras na ordem indicada."
+      },
       {
         "type": "image",
         "title": "Placa oblíqua",
@@ -1074,6 +1162,11 @@ window.ZenithV6Puzzles=[
     "inscription": "ETH MIR; ETH #1 VEK",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Descubra o que o arquivo de imagem conserva além da superfície, usando a comparação com o palimpsesto. Leia os arquivos internos.\nInscrição esperada: Palavra selecionada + quantidade de arquivos internos.\nConfirme também a observação no campo separado de proveniência."
+      },
+      {
         "type": "nested",
         "title": "Impressão 02 — arquivo original"
       },
@@ -1102,7 +1195,8 @@ window.ZenithV6Puzzles=[
         "026caff903dbaadd",
         "f52311354b9dda4f",
         "dd3d7d0dac6fc0dd"
-      ]
+      ],
+      "extra": "https://mith.umd.edu/research/archimedes-palimpsest/"
     }
   },
   {
@@ -1110,6 +1204,11 @@ window.ZenithV6Puzzles=[
     "title": "A escala recursiva",
     "inscription": "KAI MIR; KAI 2 VEK",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Compare cada bloco com o bloco superior esquerdo. Localize as três células diferentes e aplique a inscrição à lista de coordenadas.\nInscrição esperada: Uma coordenada global na ordem linha,coluna, começando em 1."
+      },
       {
         "type": "image",
         "title": "Placa de repetição",
@@ -1132,6 +1231,11 @@ window.ZenithV6Puzzles=[
     "title": "O documento que não existe",
     "inscription": "KAI 2 VEK; ORA MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique o formato do arquivo baixado e examine as dimensões e posições dos retângulos. Selecione a forma pedida.\nInscrição esperada: Altura, largura, y, x (quatro inteiros)."
+      },
       {
         "type": "file",
         "title": "Impressão sem extensão",
@@ -1160,6 +1264,11 @@ window.ZenithV6Puzzles=[
     "title": "As cores que se anulam",
     "inscription": "ORA MIR; ETH 2 VEK",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Deduza a transformação de cor pelas três amostras unitárias. Calcule as saídas de P e Q e aplique a inscrição.\nInscrição esperada: Três inteiros na ordem X,Y,Z."
+      },
       {
         "type": "table",
         "title": "Aferição RGB",
@@ -1215,6 +1324,11 @@ window.ZenithV6Puzzles=[
     "inscription": "KAI MIR; KAI 1 VEK",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Conte as repetições da imagem nos dois eixos (ou use Fourier). Aplique a inscrição e calcule o período espacial do padrão selecionado.\nInscrição esperada: Número de ciclos, período em pixels."
+      },
+      {
         "type": "image",
         "title": "Impressão periódica",
         "kind": "fourier"
@@ -1236,6 +1350,11 @@ window.ZenithV6Puzzles=[
     "title": "O manuscrito em doze folhas",
     "inscription": "ORA MIR; ETH #4 VEK",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Examine o fólio histórico para confirmar sua proveniência. Reconstrua a ordem das doze folhas do inventário pela ligação entre as bordas.\nInscrição esperada: Margem selecionada + número da folha, sem o prefixo F.\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "table",
         "title": "Inventário de bordas",
@@ -1323,7 +1442,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Nota do encadernador",
-        "text": "Comece pela folha que não recebe nenhuma saída. As bordas iguais se unem. Reconstrua a ordem completa; inverta a lista de margens e selecione a quarta margem. Inscreva também o número identificador da folha."
+        "text": "Comece pela folha cuja marca de entrada não aparece como saída de nenhuma outra folha. A saída de cada folha deve corresponder à entrada da seguinte. Reconstrua a ordem completa, inverta a lista de folhas e selecione a quarta; informe sua margem e o número identificador sem o prefixo F."
       }
     ],
     "fragment": "Y2",
@@ -1352,6 +1471,11 @@ window.ZenithV6Puzzles=[
     "title": "A placa das ausências",
     "inscription": "ORA MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Reconstrua a ordem dos sete fragmentos pelas relações de posição. Aplique a inscrição e recupere os identificadores no dossiê.\nInscrição esperada: Sete fragmentos completos com letra e número."
+      },
       {
         "type": "text",
         "title": "Matriz de proveniência",
@@ -1385,6 +1509,11 @@ window.ZenithV6Puzzles=[
     "title": "A viagem impossível",
     "inscription": "KAI MIR; ETH 2 VEK",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique a obra de 1904, examine seu episódio de viagem ao Sol e use a fórmula para encontrar três quadros da fita de ensaio. Aplique a inscrição à lista.\nInscrição esperada: Sobrenome do diretor + objeto selecionado + ano do filme.\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "text",
         "title": "Cartão cinematográfico",
@@ -1458,6 +1587,11 @@ window.ZenithV6Puzzles=[
     "inscription": "KAI MIR; KAI 2 VEK",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Use o catálogo histórico para determinar a norma de distância. Calcule o deslocamento dos pontos alterados e aplique a inscrição à ordem crescente.\nInscrição esperada: Letra da estrela selecionada + magnitude do deslocamento.\nConfirme também a observação no campo separado de proveniência."
+      },
+      {
         "type": "table",
         "title": "Catálogo sintético de calibração",
         "rows": [
@@ -1529,6 +1663,11 @@ window.ZenithV6Puzzles=[
     "inscription": "KAI MIR; ETH #3 VEK",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Converta os seis tempos para decimal. Nos quadros correspondentes, selecione episódios com número primo e aplique a inscrição aos objetos.\nInscrição esperada: Objeto selecionado + seu instante em segundos, na fita original."
+      },
+      {
         "type": "frames",
         "title": "Seis registros domésticos — storyboard",
         "frames": [
@@ -1561,7 +1700,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Índice",
-        "text": "Os tempos são #4, #13, #22, #31, #40, #45. Converta de base 6. A Custódia guarda apenas os eventos cujo número de episódio é primo. Aplique a inscrição à lista dos objetos restantes. Inscreva o objeto e o segundo em decimal."
+        "text": "Os tempos são #4, #13, #22, #31, #40, #45. Converta de base 6. A Custódia guarda apenas os eventos cujo número de episódio é primo. Aplique a inscrição à lista dos objetos restantes. Inscreva o objeto e o segundo em decimal. O ordinal primo refere-se ao número do episódio (01 a 06), não ao segundo em que aparece. Após selecionar o objeto, conserve seu segundo original."
       }
     ],
     "fragment": "X1",
@@ -1576,6 +1715,11 @@ window.ZenithV6Puzzles=[
     "title": "O viajante lunar",
     "inscription": "ORA MIR; ETH 1 VEK",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique o autor real da obra, confirme o epíteto do narrador e calcule as horas de chegada. Aplique a inscrição à sequência cronológica.\nInscrição esperada: Sobrenome do autor + letra do segmento + hora de chegada (HHMM).\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "text",
         "title": "Ficha bibliográfica",
@@ -1646,6 +1790,11 @@ window.ZenithV6Puzzles=[
     "inscription": "ORA MIR; ETH 2 VEK",
     "blocks": [
       {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Encontre o episódio ausente reconstruindo as duas sequências quadráticas. Aplique a inscrição ao par e calcule também a soma.\nInscrição esperada: Elemento selecionado, soma das duas medidas."
+      },
+      {
         "type": "table",
         "title": "Fichário de episódios",
         "rows": [
@@ -1699,6 +1848,11 @@ window.ZenithV6Puzzles=[
     "title": "O mapa de duas épocas",
     "inscription": "KAI MIR; KAI 1 VEK",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Compare os mapas históricos e descubra o nome omitido. Use os marcos comuns dos mapas fictícios para obter a transformação e a posição do arquivo.\nInscrição esperada: Coordenada selecionada, fator de escala.\nConfirme também a observação no campo separado de proveniência."
+      },
       {
         "type": "table",
         "title": "Mapa de referência A — fictício",
@@ -1792,6 +1946,11 @@ window.ZenithV6Puzzles=[
     "blocks": [
       {
         "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Identifique a produtora do filme e consulte a descrição da sequência final. Compare os quadros das duas versões do ensaio e aplique a inscrição.\nInscrição esperada: Produtora original + objeto selecionado + ano do filme.\nConfirme também a observação no campo separado de proveniência."
+      },
+      {
+        "type": "text",
         "title": "Ficha de cinema",
         "text": "1908. Filme mudo sobre uma mão artificial que age por conta própria. Identifique a obra. O material abaixo é um storyboard autoral de comparação, não os fotogramas históricos."
       },
@@ -1842,7 +2001,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Registro",
-        "text": "Use somente os quadros em que os objetos diferem. Ordene pela duração. Leia os objetos da versão B, aplique a inscrição e registre o último objeto divergente acompanhado do ano da obra. Anteponha o nome da produtora original do filme histórico."
+        "text": "Use somente os quadros em que os objetos diferem. Ordene pelo instante em segundos, do menor ao maior. Leia os objetos da versão B, aplique a inscrição e registre o último objeto divergente acompanhado do ano da obra. Anteponha o nome da produtora original do filme histórico."
       },
       {
         "type": "link",
@@ -1876,7 +2035,8 @@ window.ZenithV6Puzzles=[
         "3b1d9a29e7cad545",
         "b6fa41a9dbc29507",
         "2f2278fbcb1d6c87"
-      ]
+      ],
+      "extra": "https://www.co.silentera.com/PSFL/data/T/ThievingHand1908.html"
     }
   },
   {
@@ -1884,6 +2044,11 @@ window.ZenithV6Puzzles=[
     "title": "A cronologia adulterada",
     "inscription": "ORA MIR",
     "blocks": [
+      {
+        "type": "text",
+        "title": "PROTOCOLO DE RESTITUIÇÃO",
+        "text": "Reconstrua a cronologia única pelas relações de precedência. Aplique a inscrição e consulte o dossiê.\nInscrição esperada: Sete fragmentos completos com letra e número."
+      },
       {
         "type": "text",
         "title": "Ata de sete registros",

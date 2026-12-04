@@ -150,7 +150,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "link",
         "title": "Acervo textual de referência",
-        "url": "https://www.gutenberg.org/files/97/97-h/97-h.htm"
+        "url": "https://standardebooks.org/ebooks/edwin-a-abbott/flatland"
       }
     ],
     "fragment": "M2",
@@ -160,7 +160,7 @@ window.ZenithV6Puzzles=[
     "check": "7af16c01bb033aeb",
     "research": {
       "name": "Flatland — capítulo sobre a classificação social",
-      "url": "https://www.gutenberg.org/files/97/97-h/97-h.htm",
+      "url": "https://standardebooks.org/ebooks/edwin-a-abbott/flatland",
       "q": "Na introdução de Flatland, o narrador identifica sua própria figura geométrica. Qual é essa figura? Confirme no texto original, não apenas na classificação geral das profissões.",
       "method": "O narrador representa uma perspectiva interna ao plano. Compare-a com a seção de um objeto tridimensional; não confunda a figura vista com o objeto integral.",
       "note": "A observação depende da dimensão do observador.",
@@ -173,7 +173,7 @@ window.ZenithV6Puzzles=[
         "cac47e2b420d3e7b",
         "0bb99f4e8f14d524"
       ],
-      "extra": "https://www.gutenberg.org/ebooks/97"
+      "extra": "https://digital.library.upenn.edu/webbin/gutbook/lookup?num=97"
     }
   },
   {

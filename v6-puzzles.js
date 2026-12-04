@@ -713,7 +713,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "link",
         "title": "Catálogo histórico de música",
-        "url": "https://wellcomecollection.org/works/nu5fhxgj"
+        "url": "https://www.e-rara.ch/zut/content/titleinfo/3559236"
       }
     ],
     "fragment": "F2",
@@ -731,7 +731,8 @@ window.ZenithV6Puzzles=[
         "1beb2a448e88b7a6",
         "5e0f1f2859b13f00",
         "3f3d0c74d99c8cf4"
-      ]
+      ],
+      "extra": "https://www.e-rara.ch/zut/content/titleinfo/3559236"
     }
   },
   {
@@ -1434,7 +1435,7 @@ window.ZenithV6Puzzles=[
     "research": {
       "name": "Le Voyage à travers l'impossible — filme de 1904",
       "url": "https://commons.wikimedia.org/wiki/File:Le_Voyage_%C3%A0_travers_l%27impossible_%28Georges_M%C3%A9li%C3%A8s%2C_1904%29.webm",
-      "extra": "https://www.acmi.net.au/works/114006--voyage-a-travers-limpossible/",
+      "extra": "https://grimh.org/index.php?Itemid=713&id=7042&lang=fr&layout=edit&option=com_content&view=article",
       "q": "No episódio da chegada ao Sol, que meio de transporte conduz a expedição? Observe o filme ou consulte o registro cinematográfico.",
       "method": "Identifique a sequência de viagem antes de consultar os quadros de ensaio. Os tempos da tabela são marcas de uma reconstrução ficcional, não timestamps do filme real.",
       "note": "Uma reconstrução precisa declarar de que fonte se separa.",
@@ -1629,7 +1630,7 @@ window.ZenithV6Puzzles=[
     "research": {
       "name": "The Man in the Moone — edição de 1638",
       "url": "https://catalog.folger.edu/record/68197",
-      "extra": "https://learninglink.oup.com/access/content/history-in-practice-western-civ/backman3e-student-resources-volume-1-chapter-14-section-1-history-through-literature-2",
+      "extra": "https://sf-encyclopedia.com/entry/godwin_francis",
       "q": "Na ficha da edição original, o narrador Domingo Gonsales recebe um epíteto inglês depois do nome. Transcreva esse epíteto, sem o artigo inicial se preferir.",
       "method": "O nome impresso do narrador não é a autoria real. Identifique o autor e calcule a chegada a partir da tabela do recinto.",
       "note": "A identidade apresentada por uma voz não basta para identificar seu autor.",

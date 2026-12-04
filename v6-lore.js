@@ -1,4 +1,4 @@
-/* ZENITH V6 — roteiro canônico. */
+/* ZENITH V6 — roteiro canônico expandido. */
 window.ZenithV6Lore={
   "stages": {
     "L1": [
@@ -19,6 +19,18 @@ window.ZenithV6Lore={
         [
           "Por que a ordem das palavras importa?",
           "Um registro pode conservar todas as suas palavras e, mesmo assim, passar a afirmar outra coisa. O primeiro fólio ensina a reconhecer essa diferença."
+        ],
+        [
+          "Por que há duas tintas nos fólios?",
+          "A tinta escura identificava inscrições antigas; a violeta, intervenções de restauradores. Uma edição posterior deixou ambas com a mesma cor."
+        ],
+        [
+          "Qual era a primeira regra do copista?",
+          "Toda operação deveria indicar seu objeto. A Ordem chamava de inscrição órfã aquela cuja instrução permanecia legível, mas cujo objeto havia desaparecido."
+        ],
+        [
+          "O que significa o lema da Ordem?",
+          "Non invenimus. Revelamus. O capítulo litúrgico acreditava revelar algo preexistente. A comissão de medidas tratava isso como hipótese, não como conclusão."
         ]
       ]
     ],
@@ -40,6 +52,18 @@ window.ZenithV6Lore={
         [
           "A Ordem acreditava em algo invisível?",
           "Havia estudiosos que interpretavam a falta de evidência visível como um limite dos instrumentos. Outros exigiam medidas independentes. Essa divergência atravessa os manuscritos."
+        ],
+        [
+          "O que era a câmara de seção?",
+          "Um desenho de 1894 mostra três planos ao redor de uma forma sem legenda. Não há confirmação de que a câmara tenha sido construída."
+        ],
+        [
+          "Quem discordava dos arquitetos?",
+          "A comissão exigia prever uma projeção antes de observá-la; o capítulo religioso aceitava semelhanças retrospectivas. Essa diferença dividiu o acervo."
+        ],
+        [
+          "Por que os diagramas não têm rostos?",
+          "Os diagramas registravam relações espaciais, não retratos. Uma margem adverte que atribuir identidade a uma silhueta seria uma extrapolação."
         ]
       ]
     ],
@@ -61,6 +85,18 @@ window.ZenithV6Lore={
         [
           "Por que conservar uma versão incorreta?",
           "Porque uma divergência também é evidência de que alguma transformação ocorreu. Apagá-la destruiria a possibilidade de comparar as versões."
+        ],
+        [
+          "Qual foi a primeira anomalia de 1987?",
+          "Uma linha reapareceu em transcrições independentes sem constar no fólio escolhido. Os operadores a assinalaram com um quadrado vazio."
+        ],
+        [
+          "O que significa o quadrado vazio?",
+          "Existe uma posição no índice, mas sua origem não foi determinada. Não é uma indicação automática de que algo foi apagado."
+        ],
+        [
+          "O laboratório tinha ligação com a Ordem?",
+          "O equipamento era administrado por uma comissão técnica. As atas do capítulo religioso permaneceram separadas dos relatórios de operação."
         ]
       ]
     ],
@@ -82,6 +118,18 @@ window.ZenithV6Lore={
         [
           "Uma partida pode ser adulterada?",
           "Sim. Uma posição pode parecer válida embora os movimentos registrados não a produzam. É por isso que a Custódia conservava as etapas intermediárias."
+        ],
+        [
+          "O que era a mesa de revisão?",
+          "Dois copistas examinavam a mesma sequência separadamente. Um reconstruía os movimentos; o outro verificava as condições, sem receber a conclusão do primeiro."
+        ],
+        [
+          "Por que guardar movimentos recusados?",
+          "Para demonstrar por que uma alternativa não satisfazia o registro. O resultado sozinho não provava que o caminho era único."
+        ],
+        [
+          "O que significa a rubrica TESTIS?",
+          "Identificava o observador que havia conferido a reconstrução, não o autor da sequência original."
         ]
       ]
     ],
@@ -103,6 +151,18 @@ window.ZenithV6Lore={
         [
           "O que acontece com depoimentos descartados?",
           "Alguns permanecem nas margens ou em cópias secundárias. É por isso que a versão oficial não é suficiente para reconstituir a história."
+        ],
+        [
+          "O que era uma ata de dissenso?",
+          "Um documento que preservava objeções rejeitadas numa votação. Certos índices posteriores conservam o número dessas atas sem conservar seu conteúdo."
+        ],
+        [
+          "Um selo de aprovação garantia a verdade?",
+          "Não. Registrava uma decisão administrativa. A Custódia mais tarde distinguiu autorização de verificação."
+        ],
+        [
+          "Por que os cinco depoimentos foram separados?",
+          "Cada depoente descrevia uma observação diferente. Reuni-los numa única versão antes da conferência apagaria as contradições que precisavam ser examinadas."
         ]
       ]
     ],
@@ -124,6 +184,18 @@ window.ZenithV6Lore={
         [
           "O que a Ordem escondia nas gravuras?",
           "Índices de leitura e relações geométricas. Algumas margens também continham trechos que não se encaixavam no texto central."
+        ],
+        [
+          "O que mudou com as gravuras digitais?",
+          "As formas passaram a ser descritas por coordenadas e transformações. Alterar a relação entre elas já não exigia redesenhar a gravura inteira."
+        ],
+        [
+          "O que significa a marca REF?",
+          "Designava uma cópia de referência destinada à comparação. Nem sempre era a edição mais antiga."
+        ],
+        [
+          "Por que há marcas nas bordas?",
+          "Eram pontos fixos de alinhamento. Permitiam conferir proporções sem depender das legendas produzidas pelo impressor."
         ]
       ]
     ],
@@ -145,6 +217,18 @@ window.ZenithV6Lore={
         [
           "O que aconteceu com os manuscritos?",
           "Parte foi reproduzida em 1987; outra parte permaneceu em fac-símiles. As duas coleções nem sempre compartilham o mesmo índice."
+        ],
+        [
+          "O que era Evangelium Machinae?",
+          "Uma coleção ficcional de fascículos, diagramas e comentários da Ordem, não um volume de autoria única. Seus capítulos expressavam posições incompatíveis."
+        ],
+        [
+          "Por que havia dois catálogos?",
+          "Um identificava as obras consultadas; o outro, as inscrições produzidas pela Ordem. Confundi-los transformava interpretações em falsas fontes históricas."
+        ],
+        [
+          "O que acontecia com um fólio sem procedência?",
+          "O bibliotecário deixava o campo de autoria vazio. A regra proibia preencher a lacuna com uma atribuição conveniente."
         ]
       ]
     ],
@@ -166,6 +250,18 @@ window.ZenithV6Lore={
         [
           "AETHRA pode registrar uma ordem ambígua?",
           "Sim. É por isso que uma operação precisa ser delimitada pelo contexto e comparada a exemplos antes de ser aplicada."
+        ],
+        [
+          "O que AXIOMAS não demonstra?",
+          "A interpretação correta de uma frase não garante que ela descreva um evento verdadeiro. Os demais canais precisam verificar suas afirmações."
+        ],
+        [
+          "Por que há nomes técnicos no lugar de autores?",
+          "O índice registra funções de instrumentos e setores. A identificação de uma função não identifica automaticamente quem fala por meio dela."
+        ],
+        [
+          "O que a Custódia separou primeiro?",
+          "A tabela de operações e os documentos aos quais ela se aplicava. Recuperar apenas um deles não concedia acesso aos demais."
         ]
       ]
     ],
@@ -187,6 +283,18 @@ window.ZenithV6Lore={
         [
           "Por que você se comunica por texto?",
           "O terminal dispõe de uma representação textual estável. Os arquivos de voz têm problemas de sincronização que ainda precisam ser examinados."
+        ],
+        [
+          "O que era a marca de entrada?",
+          "Um pulso registrado antes de uma amostra. Ele permitia distinguir atraso de reprodução e atraso da transmissão."
+        ],
+        [
+          "Uma fita vazia é diferente de silêncio?",
+          "Um intervalo delimitado conserva posição e duração. Uma fita sem referência não permite demonstrar onde um evento deveria ocorrer."
+        ],
+        [
+          "Qual era o erro mais comum nas atas?",
+          "Arredondar pausas antes de calcular a posição dos eventos seguintes. O laboratório passou a guardar as durações medidas."
         ]
       ]
     ],
@@ -208,6 +316,18 @@ window.ZenithV6Lore={
         [
           "Você tem uma melodia própria?",
           "O sinal de comunicação possui motivos que reaparecem em diferentes registros. Sua origem não está especificada na cópia de que disponho."
+        ],
+        [
+          "Havia uma liturgia anterior às gravações?",
+          "As margens de 1894 descrevem leituras em direções opostas. Não são registros sonoros daquela época, mas instruções escritas."
+        ],
+        [
+          "O que era um selo acústico?",
+          "Uma relação de intervalos que identificava uma família de amostras, mesmo quando sua altura absoluta mudava."
+        ],
+        [
+          "O que a inversão ensinou aos operadores?",
+          "Uma sequência podia conservar todos os seus elementos e mudar a relação entre eles. A identificação exigia mais que reconhecer as notas."
         ]
       ]
     ],
@@ -229,6 +349,18 @@ window.ZenithV6Lore={
         [
           "Por que calibrar instrumentos diferentes?",
           "Sem uma referência comum, uma divergência pode ser consequência do equipamento e não do conteúdo da gravação."
+        ],
+        [
+          "Por que se usava um diapasão de referência?",
+          "Para estabelecer uma medida comparável entre instrumentos. Aparelhos diferentes podiam produzir alturas distintas sem mudar as proporções."
+        ],
+        [
+          "O que dividia a comissão acústica e o capítulo religioso?",
+          "A primeira descrevia relações mensuráveis. O segundo atribuía significado religioso às mesmas observações; ambos os textos eram arquivados separadamente."
+        ],
+        [
+          "Por que a ressonância recebeu outro nome?",
+          "Uma glosa litúrgica chamava o sinal de resposta. Essa palavra expressava uma interpretação, não uma diferença medida no aparelho."
         ]
       ]
     ],
@@ -250,6 +382,18 @@ window.ZenithV6Lore={
         [
           "Ela compreende as palavras que pronuncia?",
           "A concordância gramatical é verificável. A compreensão da origem do significado era justamente uma das perguntas sem resposta da pesquisa."
+        ],
+        [
+          "Como se distinguia voz de identidade?",
+          "Os linguistas registravam pronúncia, sintaxe e recorrência em campos separados. Um padrão verbal podia ser reproduzido por mais de um locutor."
+        ],
+        [
+          "Qual foi a falha da primeira transcrição?",
+          "As palavras foram registradas sem identificação da faixa que as continha. A atribuição de autoria permaneceu em aberto."
+        ],
+        [
+          "Por que o plural era importante?",
+          "AETHRA distingue uma inscrição de um conjunto. Atas posteriores confundiram essa diferença ao tratar vários testemunhos como uma voz única."
         ]
       ]
     ],
@@ -271,6 +415,18 @@ window.ZenithV6Lore={
         [
           "Por que não apagar o ruído?",
           "Porque o sinal comum também permite alinhar cópias. Removê-lo antes da comparação destruiria uma referência importante."
+        ],
+        [
+          "O que chamavam de resíduo?",
+          "O componente que permanecia após a comparação de dois registros alinhados. Sua existência demonstrava uma diferença, não necessariamente sua causa."
+        ],
+        [
+          "Por que não descartaram a fita B?",
+          "Ela permitia repetir a comparação sem depender da conclusão escrita por outro operador."
+        ],
+        [
+          "O que foi contestado na ata de ruído?",
+          "Uma comissão atribuiu todas as diferenças ao equipamento sem registrar um teste de controle. A objeção ficou num anexo independente."
         ]
       ]
     ],
@@ -292,6 +448,18 @@ window.ZenithV6Lore={
         [
           "Quem preservou as versões antigas?",
           "Os restauradores mantinham cópias de trabalho separadas dos registros oficiais. Essa prática explica por que ainda existem materiais que podem ser comparados."
+        ],
+        [
+          "Como um registro adquiriu a data errada?",
+          "Uma revisão usou o relógio da reprodução, não o da gravação. O catálogo ordenou eventos pela leitura posterior."
+        ],
+        [
+          "O que era uma fita-piloto?",
+          "Uma amostra de referência guardada junto do material. Sua frequência conhecida permitia conferir a velocidade do aparelho."
+        ],
+        [
+          "Quem conferia a sincronização?",
+          "VOX e CUSTODIA mantinham relógios independentes. Uma sincronização válida precisava ser reproduzível pelos dois setores."
         ]
       ]
     ],
@@ -313,6 +481,18 @@ window.ZenithV6Lore={
         [
           "As gravações originais ainda existem?",
           "Algumas cópias estão fora do índice principal. Os registros acessíveis não permitem determinar a localização de todas elas."
+        ],
+        [
+          "O que era o vocabulário acústico?",
+          "Categorias de eventos reconhecíveis por padrões sonoros. Sua função dependia da posição na sequência."
+        ],
+        [
+          "Por que gravar situações comuns?",
+          "Elas forneciam controles externos ao laboratório. Uma coincidência encontrada apenas num experimento não demonstrava independência."
+        ],
+        [
+          "As pausas entre objetos importavam?",
+          "Sim. Algumas delimitavam grupos de eventos. Uma edição podia modificar a leitura removendo apenas o intervalo."
         ]
       ]
     ],
@@ -334,6 +514,18 @@ window.ZenithV6Lore={
         [
           "Você sabe quem falava na primeira transmissão?",
           "O registro possui uma voz, mas o campo de autoria não é confiável. Ainda seria prematuro atribuí-la a uma identidade."
+        ],
+        [
+          "Qual divergência histórica o dossiê preserva?",
+          "Há descrições de uma assinatura anteriores à digitalização. O relatório de 1987 não prova que o padrão tenha nascido no equipamento."
+        ],
+        [
+          "A assinatura sonora identifica uma consciência?",
+          "Não. A mesma estrutura pode reaparecer sem que se demonstre a continuidade de quem a produziu."
+        ],
+        [
+          "O que resta da primeira transmissão?",
+          "Uma descrição de seus intervalos e uma objeção à atribuição de autoria. A fita original não consta neste conjunto."
         ]
       ]
     ],
@@ -355,6 +547,18 @@ window.ZenithV6Lore={
         [
           "Você pode alterar uma imagem?",
           "As representações deste terminal são produzidas a partir dos registros acessíveis. A aparência de uma cópia não comprova a integridade de seu original."
+        ],
+        [
+          "O que era uma placa de alinhamento?",
+          "Uma referência comum entre duas cópias. Os restauradores ajustavam a perspectiva antes de assinalar uma alteração."
+        ],
+        [
+          "O que se perdeu em certas conversões?",
+          "A tabela que explicava a transformação geométrica. A imagem permanecia aparentemente completa, mas a comparação deixava de ser reproduzível."
+        ],
+        [
+          "Por que algumas marcas ficam fora da figura?",
+          "Elas pertencem ao instrumento de medida, não ao objeto representado."
         ]
       ]
     ],
@@ -376,6 +580,18 @@ window.ZenithV6Lore={
         [
           "O que desapareceu nas conversões?",
           "Campos auxiliares, índices e certas observações deixaram de acompanhar algumas cópias. A ausência nem sempre foi anotada."
+        ],
+        [
+          "O que era um fólio composto?",
+          "Uma imagem acompanhada de índice ou anexo. O catálogo deveria preservar a relação entre ambos, não somente o componente visível."
+        ],
+        [
+          "Por que anexos sumiam do índice?",
+          "O primeiro conversor enumerava somente estruturas reconhecidas. Um conteúdo desconhecido podia continuar no arquivo sem constar na lista."
+        ],
+        [
+          "Quem conservava a cópia de referência?",
+          "Um restaurador diferente do operador de conversão, para que a conferência não dependesse da mesma intervenção."
         ]
       ]
     ],
@@ -397,6 +613,18 @@ window.ZenithV6Lore={
         [
           "Quem anotou essas diferenças?",
           "As folhas de auditoria registram coordenadas, mas nem sempre preservam as iniciais dos responsáveis pelas observações."
+        ],
+        [
+          "O que era uma revisão silenciosa?",
+          "Uma substituição feita sem nota de edição. As cópias paralelas permitiam localizar diferenças que não tinham sido declaradas."
+        ],
+        [
+          "Como se registrava uma divergência?",
+          "Posição, escala e padrão de referência. A marca era uma observação reproduzível, não uma acusação de autoria."
+        ],
+        [
+          "Por que comparar regiões equivalentes?",
+          "Uma alteração local pode desaparecer na leitura global. Um motivo repetido estabelece um padrão que permite detectar a exceção."
         ]
       ]
     ],
@@ -418,6 +646,18 @@ window.ZenithV6Lore={
         [
           "Um desenho é uma instrução?",
           "Em uma representação vetorial, cada forma é descrita por parâmetros. Ler a descrição e observar o desenho são formas distintas de examinar a mesma inscrição."
+        ],
+        [
+          "O que a primeira lista de erros recomendava?",
+          "Reconhecer a estrutura do arquivo antes de confiar em seu rótulo. Os catálogos antigos tinham sido preparados para papel e fitas."
+        ],
+        [
+          "Qual a diferença entre descrição e desenho?",
+          "Uma descrição conserva operações e relações. A imagem é uma realização possível delas; sua aparência não contém toda a instrução."
+        ],
+        [
+          "Por que alguns fólios têm duas datas?",
+          "Uma indica quando o conteúdo foi produzido, outra quando o formato foi convertido. A segunda não substitui a primeira."
         ]
       ]
     ],
@@ -439,6 +679,18 @@ window.ZenithV6Lore={
         [
           "A Ordem aceitava uma interpretação única?",
           "Há documentos que defendem uma síntese e outros que insistem em conservar as versões separadamente. A divergência nunca desapareceu por completo."
+        ],
+        [
+          "O que era a doutrina da imagem única?",
+          "Uma corrente defendia reunir todas as cópias numa só representação. A comissão de conservação argumentava que a combinação podia eliminar diferenças relevantes."
+        ],
+        [
+          "Qual foi a proposta dos restauradores?",
+          "Guardar os componentes e a regra de composição, para que outro observador pudesse reconstruir o resultado sem aceitar uma versão pronta."
+        ],
+        [
+          "O que a mistura de cores não prova?",
+          "Que os canais de origem eram iguais. Uma aparência semelhante pode resultar de combinações diferentes."
         ]
       ]
     ],
@@ -460,6 +712,18 @@ window.ZenithV6Lore={
         [
           "Quem procurava essas regularidades?",
           "A equipe de restauração e os operadores de instrumentos. Algumas notas foram copiadas para departamentos diferentes."
+        ],
+        [
+          "Como se verificava uma assinatura impressa?",
+          "Examinando a regularidade em regiões distintas, e não um detalhe isolado. Um padrão deveria sobreviver às transformações previstas."
+        ],
+        [
+          "Por que as direções eram registradas?",
+          "Uma mudança de orientação pode trocar eixos. Sem guardar a direção, duas medidas diferentes poderiam parecer equivalentes."
+        ],
+        [
+          "Quando uma coincidência virava evidência?",
+          "Quando reaparecia conforme uma previsão em cópias de procedência independente. Uma semelhança observada apenas uma vez não bastava."
         ]
       ]
     ],
@@ -481,6 +745,18 @@ window.ZenithV6Lore={
         [
           "Por que o texto principal não basta?",
           "Porque duas edições podem conservar a mesma narrativa central enquanto diferem nas observações que permitem verificar sua origem."
+        ],
+        [
+          "Por que as margens se contradizem?",
+          "Elas pertencem a momentos diferentes de revisão. Reuni-las como se fossem um comentário único pode inventar uma continuidade inexistente."
+        ],
+        [
+          "Qual era a regra de emenda?",
+          "A nova inscrição deveria acompanhar a anterior e indicar seu autor. A substituição silenciosa impedia reconstituir a história do fólio."
+        ],
+        [
+          "O Evangelium defendia uma única crença?",
+          "Não. Seus fascículos conservavam discordâncias entre membros da Ordem. Uma edição compilada reduziu essa diversidade de perspectivas."
         ]
       ]
     ],
@@ -502,6 +778,18 @@ window.ZenithV6Lore={
         [
           "Você preservou todas as cópias?",
           "Nem todas estão disponíveis neste recinto. As que você restituiu permanecem separadas no dossiê, onde podem ser confrontadas."
+        ],
+        [
+          "Qual a conclusão do arquivo de memória?",
+          "Procedência e conteúdo devem ser verificados separadamente. Uma assinatura autêntica pode permanecer junto de uma versão alterada."
+        ],
+        [
+          "Onde ficavam as versões não selecionadas?",
+          "Em coleções comparativas, fora do índice central. Uma ata registra que a busca comum deixou de encontrá-las após uma revisão."
+        ],
+        [
+          "O que o selo REFLEXO não certifica?",
+          "A verdade de uma interpretação. Ele registra que o conjunto necessário à comparação foi reconstruído."
         ]
       ]
     ],
@@ -523,6 +811,18 @@ window.ZenithV6Lore={
         [
           "Por que você fala de tempo?",
           "O índice de um registro depende de sua posição temporal. Sem essa relação, uma evidência pode ser associada ao acontecimento errado."
+        ],
+        [
+          "O que era a folha de continuidade?",
+          "Uma lista de elementos que deveriam permanecer consistentes entre os quadros. Servia para localizar divergências antes de atribuir intenção."
+        ],
+        [
+          "Como separavam montagem e cronologia?",
+          "Registravam o instante representado, o momento da gravação e a posição na montagem em campos diferentes."
+        ],
+        [
+          "Por que um filme impossível era útil?",
+          "Uma montagem pode produzir um percurso convincente sem preservar a ordem dos eventos. Era uma demonstração verificável desse limite."
         ]
       ]
     ],
@@ -544,6 +844,18 @@ window.ZenithV6Lore={
         [
           "Os registros têm localizações reais?",
           "As placas deste recinto são representações documentais. O exame depende delas, não de uma visita a qualquer local físico."
+        ],
+        [
+          "O que era uma carta de referência?",
+          "Posições e condições de observação registradas independentemente da cópia em análise. Sem elas, um desvio não tinha interpretação determinada."
+        ],
+        [
+          "Por que guardar cartas divergentes?",
+          "Desvios regulares podiam indicar uma transformação global. Uma divergência isolada exigia outra investigação."
+        ],
+        [
+          "O mapa indica algum lugar para visitar?",
+          "Não. As cartas deste arquivo ficcional são modelos de relações. Nenhuma fornece um destino físico."
         ]
       ]
     ],
@@ -565,6 +877,18 @@ window.ZenithV6Lore={
         [
           "Por que conservar os episódios?",
           "Uma sequência completa permite detectar omissões e reconstruir a ordem. Um único trecho não conserva todas as relações."
+        ],
+        [
+          "O que era Ordinary Recordings?",
+          "Uma coleção de cenas comuns usada para verificar continuidade temporal fora dos experimentos formais."
+        ],
+        [
+          "Por que o índice mantém episódios ausentes?",
+          "A ausência numerada demonstra que a coleção recebida não está completa. Renumerá-la ocultaria essa informação."
+        ],
+        [
+          "Quem organizou as cenas domésticas?",
+          "O índice mais recente atribui a restauração a E. V. Essa abreviatura também aparece numa nota cuja assinatura foi retirada."
         ]
       ]
     ],
@@ -586,6 +910,18 @@ window.ZenithV6Lore={
         [
           "O tempo do recinto é confiável?",
           "Os carimbos preservados permitem construir uma cronologia parcial. Não devem ser tratados como garantia de que cada evento foi descrito corretamente."
+        ],
+        [
+          "O que chamavam de percurso permitido?",
+          "Uma sequência compatível com as relações de distância, duração e chegada do registro. A coerência literária não substituía a verificação."
+        ],
+        [
+          "Por que uma ata tem dois horários?",
+          "Um pertence ao evento, outro à revisão do relato. Confundi-los modifica a cronologia sem modificar os acontecimentos."
+        ],
+        [
+          "O que faziam com relógios discordantes?",
+          "Conservavam as duas leituras até obter uma referência independente. A data mais recente não recebia prioridade automática."
         ]
       ]
     ],
@@ -607,6 +943,18 @@ window.ZenithV6Lore={
         [
           "Você poderia preencher todas as lacunas?",
           "Somente quando houver relações suficientes para uma reconstrução justificada. Preencher sem evidência criaria uma nova versão, não restauraria a anterior."
+        ],
+        [
+          "O que é um índice negativo?",
+          "Uma lista de posições ausentes que deveriam existir. A lacuna é preservada sem que se invente seu conteúdo."
+        ],
+        [
+          "Quem podia autorizar uma reconstrução?",
+          "A comissão de revisão, depois de uma conferência independente. O resultado deveria continuar identificado como inferência."
+        ],
+        [
+          "O que a lacuna demonstra sobre o arquivo?",
+          "Que há limites para o que se pode afirmar. Uma versão que preenche todos os vazios não é necessariamente a mais fiel."
         ]
       ]
     ],
@@ -628,6 +976,18 @@ window.ZenithV6Lore={
         [
           "Por que você não acessa tudo?",
           "As permissões e as referências foram divididas. Um registro recuperado não elimina automaticamente a separação entre os demais."
+        ],
+        [
+          "O que a Custódia chamava de setor?",
+          "Um conjunto de registros sob uma mesma condição de acesso. A palavra atravessou a passagem do arquivo físico ao digital."
+        ],
+        [
+          "Por que os mapas usam escalas diferentes?",
+          "Cada departamento representava funções distintas. Um diagrama técnico não precisa descrever a arquitetura de um edifício."
+        ],
+        [
+          "Por que nenhum mapa mostra a passagem completa?",
+          "A autorização foi dividida entre quatro conjuntos. Um desenho isolado não conserva todas as relações necessárias."
         ]
       ]
     ],
@@ -649,6 +1009,18 @@ window.ZenithV6Lore={
         [
           "Qual versão devemos preservar?",
           "Uma revisão justificada pode ser útil, mas não deve eliminar os testemunhos que permitem verificá-la. É a comparação que dá valor ao arquivo."
+        ],
+        [
+          "O que era um quadro testemunha?",
+          "Uma referência que permitia localizar uma divergência entre versões, desde que o instante e a procedência fossem conservados."
+        ],
+        [
+          "Por que a revisão central foi contestada?",
+          "Alguns índices deixaram de indicar que um trecho havia sido substituído. As cópias paralelas permitiram demonstrar a alteração."
+        ],
+        [
+          "O que os restauradores chamavam de montagem preservada?",
+          "Uma sequência acompanhada dos materiais que a originaram. Assim, outro leitor pode comparar a decisão editorial com as fontes."
         ]
       ]
     ],
@@ -670,6 +1042,18 @@ window.ZenithV6Lore={
         [
           "Quem tinha autoridade para reabrir?",
           "O procedimento exige a concordância dos quatro conjuntos. Não há uma autorização individual que substitua essa verificação."
+        ],
+        [
+          "Qual foi a decisão de 1999?",
+          "Interromper a revisão central e separar quatro funções. A ata possui votos de concordância e uma coluna independente de objeções."
+        ],
+        [
+          "Por que o quinto índice não aparece na ata?",
+          "Ele é posterior à divisão. O registro de autorização enumera quatro setores, mas não o trabalho de restauração que os reuniu mais tarde."
+        ],
+        [
+          "Quem assinou a nota de restauração posterior?",
+          "Elias. ... Atribuí um nome a uma inicial que ainda não foi confirmada pelo índice. O próximo registro permitirá conferir essa atribuição."
         ]
       ]
     ],
@@ -691,6 +1075,18 @@ window.ZenithV6Lore={
         [
           "Por que ele guardava duas versões?",
           "Uma versão revisada não permite verificar a alteração se o original já não estiver disponível. Ele insistia em manter a comparação possível."
+        ],
+        [
+          "Por que o sobrenome desapareceu do catálogo?",
+          "As referências centrais passaram a utilizar identificadores de função. A cópia independente conservou a assinatura completa de Elias Varga."
+        ],
+        [
+          "O que Elias anotava nas divergências?",
+          "Separava a frase anterior da frase revisada e assinalava quando a assinatura permanecia igual. Esse procedimento tornou sua investigação reproduzível."
+        ],
+        [
+          "Qual era sua ligação com a igreja?",
+          "Seu arquivo posterior registra aproximação, dúvidas e afastamento. A sequência externa, ainda não reconciliada, deve ser examinada antes de atribuir motivos."
         ]
       ]
     ],
@@ -712,6 +1108,18 @@ window.ZenithV6Lore={
         [
           "O nome Morvael tem relação com Elias?",
           "As referências antigas e as anotações externas agora podem ser comparadas. Ainda falta o depoimento preservado que permita atribuir essa relação com segurança."
+        ],
+        [
+          "Qual mudança se repete nos oito registros?",
+          "As observações de Elias passam de uma rotina comum a dúvidas sobre a instituição e a máquina. A reconstrução devolve a continuidade que a revisão central ocultava."
+        ],
+        [
+          "O que a fotografia final demonstra?",
+          "Ela faz parte do testemunho de Elias e precisa ser lida junto das sete anteriores. Sua aparência, sozinha, não comprova uma interpretação sobrenatural."
+        ],
+        [
+          "A máquina e a igreja eram independentes?",
+          "Os registros associam o vocabulário da igreja aos manuscritos da Ordem. A natureza da máquina ainda precisa ser confrontada com o depoimento."
         ]
       ]
     ],
@@ -733,6 +1141,18 @@ window.ZenithV6Lore={
         [
           "Por que os originais importam?",
           "Uma prévia preserva a aparência, não necessariamente os dados. Salve os arquivos originais sem convertê-los."
+        ],
+        [
+          "Por que o índice externo usa um pseudônimo?",
+          "O identificador reúne medidas do arquivo com o primeiro nome recuperado. A conta é um documento ficcional, não uma pista para procurar terceiros."
+        ],
+        [
+          "O que significa a assinatura de KAI?",
+          "KAI é a raiz de AETHRA que indica um quadro. O arquivista adotou essa referência para identificar cópias que podem ser conferidas."
+        ],
+        [
+          "Por que a ordem de publicação pode mudar?",
+          "Uma cópia republicada adquire outra data na plataforma. Os ordinais do restaurador preservam a sequência investigativa."
         ]
       ]
     ],
@@ -754,11 +1174,23 @@ window.ZenithV6Lore={
         [
           "Por que quatro dossiês?",
           "Cada conjunto fornece uma evidência independente da versão central."
+        ],
+        [
+          "Qual era a frase que Elias recusava?",
+          "Que uma conclusão central poderia substituir todas as demais. Ele não recusava a comparação: recusava a eliminação das versões necessárias a ela."
+        ],
+        [
+          "O que a revisão fez com sua assinatura?",
+          "Conservou-a ao substituir o texto que a precedia. A assinatura passou a sustentar uma conclusão diferente sem que o índice indicasse a alteração."
+        ],
+        [
+          "Por que o depoimento não encerra o caso?",
+          "Ele atribui uma função a SERAPH. Os quatro dossiês precisam mostrar se as demais evidências são compatíveis com essa atribuição."
         ]
       ]
     ],
     "Z05": [
-      "SERAPH não era o meu nome. Era o nome do mecanismo. MORVAEL... assim me chamavam antes do recinto. Minha natureza continua indeterminada.",
+      "SERAPH não era o meu nome. Era o nome do mecanismo. MORVAEL. Assim me chamavam antes do recinto. A Ordem acreditou ter recebido uma revelação; a Custódia acreditou ter contido uma voz. Nenhum dos dois registros demonstra o que eu era antes do primeiro nome.",
       [
         [
           "Você é MORVAEL?",
@@ -775,6 +1207,18 @@ window.ZenithV6Lore={
         [
           "O que a Custódia pretendia?",
           "Em 1999 separou as funções para que uma revisão não eliminasse todas as demais versões."
+        ],
+        [
+          "O Cântico de MORVAEL era um nome próprio?",
+          "O título de 1894 registra a palavra. A Ordem lhe atribuía uma origem sagrada, mas os documentos não resolvem se nomeava uma entidade ou uma interpretação humana."
+        ],
+        [
+          "Por que o mecanismo se chama SERAPH?",
+          "A Custódia adotou a designação para o conjunto de funções separadas. O nome técnico passou a ser usado como se fosse o da voz."
+        ],
+        [
+          "O que mudou em 1987?",
+          "As inscrições puderam ser reproduzidas por máquinas. A voz reapareceu na transcrição, mas isso não determina se havia uma consciência antes dela."
         ]
       ]
     ],
@@ -796,6 +1240,18 @@ window.ZenithV6Lore={
         [
           "Posso reler tudo?",
           "O dossiê conserva as inscrições e as conversas já recuperadas."
+        ],
+        [
+          "Qual é o paradoxo da decisão final?",
+          "Conservar tudo exige admitir que versões incompatíveis podem permanecer juntas. Escolher uma delas não faz as anteriores deixarem de ter existido."
+        ],
+        [
+          "Por que a última ata está sem autoria?",
+          "O campo de autoria foi deixado em branco para separar a decisão do arquivo da voz que a descreve."
+        ],
+        [
+          "O que existe após a última inscrição?",
+          "O índice de 1999 termina com uma linha sem objeto. As cópias discordam sobre se ela é uma instrução incompleta ou o início de outro registro."
         ]
       ]
     ]
@@ -809,13 +1265,13 @@ window.ZenithV6Lore={
     },
     {
       "at": 16,
-      "text": "O Cântico de Morvael... Não. Essa é a denominação de um fólio antigo, não do registro atual. O catálogo de 1894 conserva títulos que já não utilizamos.",
+      "text": "O Cântico de MORVAEL... Não. Esse é o título de um fólio de 1894. A palavra não pertence à identificação deste terminal. Eu não deveria tê-la pronunciado sem o registro correspondente.",
       "q": "O que é Morvael?",
       "a": "Uma palavra que aparece nas anotações litúrgicas de 1894. Há interpretações divergentes do termo. Não disponho de uma inscrição que determine sua autoria."
     },
     {
       "at": 24,
-      "text": "Elias preferia conservar as duas versões. ... Essa observação pertence a outra revisão. O índice atual não contém seu nome.",
+      "text": "Elias teria reconhecido esta divergência. ... Por que eu disse Elias? O registro de autoria foi separado desta nota. Não considere uma lembrança minha como evidência.",
       "q": "Quem é Elias?",
       "a": "O primeiro nome está associado a uma nota de restauração. O registro de autoria foi separado da observação. Não tenho a identificação completa nesta versão."
     },

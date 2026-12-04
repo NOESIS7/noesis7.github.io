@@ -151,7 +151,7 @@ window.ZenithV6Puzzles=[
     "research": {
       "name": "Flatland — capítulo sobre a classificação social",
       "url": "https://www.gutenberg.org/files/201/201-h/201-h.htm",
-      "q": "No trecho sobre as classes sociais, qual é a figura geométrica dos advogados, categoria à qual pertence o narrador? Escreva o nome da figura em português ou inglês.",
+      "q": "Na introdução de Flatland, o narrador identifica sua própria figura geométrica. Qual é essa figura? Confirme no texto original, não apenas na classificação geral das profissões.",
       "method": "O narrador representa uma perspectiva interna ao plano. Compare-a com a seção de um objeto tridimensional; não confunda a figura vista com o objeto integral.",
       "note": "A observação depende da dimensão do observador.",
       "checks": [
@@ -948,9 +948,9 @@ window.ZenithV6Puzzles=[
     "check": "073a159050565e62",
     "research": {
       "name": "Atalanta fugiens — edição digital Furnace and Fugue",
-      "url": "https://pfandfcit.services.brown.edu/essays/bilak/",
-      "extra": "https://pfandfcit.services.brown.edu/atalanta-fugiens/emblem03.html",
-      "q": "Examine o emblema III e a análise da composição. Identifique, pelo nome em latim ou pela tradução, o objeto associado à voz que retarda a perseguição. Não confunda as duas personagens com a terceira voz.",
+      "url": "https://pfandfcit.services.brown.edu/atalanta-fugiens/emblem01.html",
+      "extra": "https://digital.sciencehistory.org/works/pc289j53n/viewer/8k71nj20c",
+      "q": "Na edição musical, examine as três vozes da fuga I. A terceira voz tem o nome Pomum objectum na descrição do acervo histórico. Qual objeto do mito de Atalanta esse nome representa? Ouça a fuga e acompanhe as linhas na partitura, se disponível.",
       "method": "O emblema combina palavra, imagem e vozes independentes. Ouça as três linhas se a edição carregar; na fita de laboratório, classifique cada frequência por sua função antes de inverter a sequência.",
       "note": "O sentido nasce da relação entre vozes, não do isolamento de uma delas.",
       "checks": [
@@ -1837,7 +1837,7 @@ window.ZenithV6Puzzles=[
     "check": "11307c15ff51d0a3",
     "research": {
       "name": "The Thieving Hand — cópia sobrevivente de 1908",
-      "url": "https://www.ww.filmpreservation.org/preserved-films/screening-room/t1-the-thieving-hand-1908",
+      "url": "https://www.filmpreservation.org/preserved-films/screening-room/t1-the-thieving-hand-1908",
       "q": "Na última sequência preservada, em que lugar o braço artificial volta ao dono anterior? Veja a cópia ou leia a descrição de preservação.",
       "method": "O filme separa o agente aparente do objeto que age. Compare as versões A e B do storyboard do recinto; não atribua a diferença ao personagem sem examinar os quadros.",
       "note": "A presença de um instrumento numa cena não identifica quem o controla.",

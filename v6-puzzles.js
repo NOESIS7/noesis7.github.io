@@ -372,7 +372,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Margem",
-        "text": "A mesma transformação afim atua em todos os pontos. KAI seleciona os pontos desconhecidos em ordem P,Q. Recupere o original do ponto selecionado. ORA MIR inverte a ordem do par. Inscreva y,x."
+        "text": "A mesma transformação afim atua em todos os pontos. KAI seleciona o ponto correspondente à marca do suporte histórico, conforme a conferência de proveniência. A inscrição confirma sua posição ordinal na lista P,Q. Recupere o original desse ponto. ORA MIR inverte a ordem do par. Inscreva y,x."
       }
     ],
     "fragment": "B8",
@@ -384,7 +384,7 @@ window.ZenithV6Puzzles=[
       "name": "Hypnerotomachia Poliphili — gravura de 1499",
       "url": "https://echoesofegypt.peabody.yale.edu/hieroglyphs/hypnerotomachia-poliphili",
       "q": "Examine a gravura do monumento na edição veneziana. Qual animal sustenta o obelisco com inscrições?",
-      "method": "A posição do objeto em relação ao suporte é a analogia do copista para a transformação: separe a forma original da posição em que sua cópia foi inscrita.",
+      "method": "A gravura distingue o monumento de seu suporte. No instrumento do recinto, a marca do suporte com quatro patas seleciona Q; a marca com duas patas seleciona P. Identifique o suporte histórico antes de aplicar a transformação afim.",
       "note": "Um mesmo objeto pode conservar a forma sob uma transformação de representação.",
       "checks": [
         "d93eb2174ba6478f",
@@ -713,7 +713,7 @@ window.ZenithV6Puzzles=[
     "research": {
       "name": "Musurgia universalis — exemplar Wellcome",
       "url": "https://wellcomecollection.org/works/nu5fhxgj",
-      "q": "Na folha de rosto, o tratado declara estar organizado em X libros. Converta o numeral romano em decimal e inscreva o número de livros (não de volumes físicos).",
+      "q": "Localize a folha de rosto (ou o título latino integral no catálogo). Quantos livros o título declara que compõem o tratado? Converta a indicação romana em decimal. Não conte os volumes físicos.",
       "method": "A distinção entre livros e volumes serve de controle para não confundir a divisão lógica de um tratado com seu suporte. Aplique VEK ao par de sons, não às frequências isoladas.",
       "note": "A estrutura de um registro é distinta da quantidade de objetos que o contêm.",
       "checks": [
@@ -950,7 +950,7 @@ window.ZenithV6Puzzles=[
       "name": "Atalanta fugiens — edição digital Furnace and Fugue",
       "url": "https://pfandfcit.services.brown.edu/essays/bilak/",
       "extra": "https://pfandfcit.services.brown.edu/atalanta-fugiens/emblem03.html",
-      "q": "Compare a análise das fugas e a edição do emblema III. Qual objeto nomeia a voz que retarda a perseguição, Pomum morans? Responda em português, inglês ou latim.",
+      "q": "Examine o emblema III e a análise da composição. Identifique, pelo nome em latim ou pela tradução, o objeto associado à voz que retarda a perseguição. Não confunda as duas personagens com a terceira voz.",
       "method": "O emblema combina palavra, imagem e vozes independentes. Ouça as três linhas se a edição carregar; na fita de laboratório, classifique cada frequência por sua função antes de inverter a sequência.",
       "note": "O sentido nasce da relação entre vozes, não do isolamento de uma delas.",
       "checks": [
@@ -1077,7 +1077,7 @@ window.ZenithV6Puzzles=[
       "name": "Palimpsesto de Arquimedes — projeto de recuperação",
       "url": "https://archimedespalimpsest.org/about/",
       "q": "O que foi escrito na camada superior do manuscrito reaproveitado no século XIII? Identifique o gênero do livro, em português ou inglês.",
-      "method": "A nova escrita não destruiu todo o conteúdo anterior. Trate o arquivo de imagem como suporte de camadas; não se limite à superfície exibida.",
+      "method": "A nova escrita não destruiu todo o conteúdo anterior. Se a camada superior do manuscrito histórico é um registro litúrgico, examine a estrutura do arquivo depois da imagem; se é um tratado de geometria, examine apenas a região desenhada. A conferência determina qual procedimento usar.",
       "note": "Uma revisão não elimina necessariamente o testemunho subjacente.",
       "checks": [
         "1297ea1e51965812",
@@ -1480,7 +1480,7 @@ window.ZenithV6Puzzles=[
       {
         "type": "text",
         "title": "Nota do cartógrafo",
-        "text": "O catálogo é uma simulação geométrica, não uma carta celeste real. Identifique estrelas deslocadas e ordene pelo deslocamento euclidiano crescente. Aplique a inscrição e escreva a letra selecionada seguida da magnitude do deslocamento."
+        "text": "O catálogo é uma simulação geométrica, não uma carta celeste real. Identifique estrelas deslocadas e ordene pelo deslocamento crescente, usando a norma indicada pela conferência de proveniência. Aplique a inscrição e escreva a letra selecionada seguida da magnitude do deslocamento."
       }
     ],
     "fragment": "W8",
@@ -1493,7 +1493,7 @@ window.ZenithV6Puzzles=[
       "name": "Catálogo estelar de Ptolomeu — Universidade de Michigan",
       "url": "https://www.early-astronomy-um.org/ancient_ptolemy.php",
       "q": "Na descrição das colunas do catálogo de estrelas, qual número indica as estrelas menos brilhantes na escala de magnitude de Ptolomeu?",
-      "method": "Compare magnitude de brilho histórica com magnitude de deslocamento geométrico. São medidas distintas; use distância euclidiana na tabela sintética, não brilho.",
+      "method": "O catálogo histórico usa magnitude de brilho; a tabela do recinto usa magnitude de deslocamento. Se a escala histórica termina em número par, use a norma euclidiana; se ímpar, use a soma das diferenças absolutas. Registre o limite histórico e aplique a norma correta.",
       "note": "A unidade e o critério de uma medida precisam permanecer explícitos.",
       "checks": [
         "330ca5890fd95f7d",
